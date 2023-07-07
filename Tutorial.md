@@ -1,0 +1,2 @@
+Tutorial ini dimaksudkan untuk memperkenalkan anda pada aplikasi **ESI Cargo Integrated System 2.0**. Ini akan menunjukkan kepada anda bagaimana aplikasi ini 
+ membantu anda melakukan automasi pada pelayanan kargo di terminal kargo langkah demi langkah.
