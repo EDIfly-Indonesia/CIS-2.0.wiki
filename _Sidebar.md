@@ -5,3 +5,4 @@
   - [Incoming Cargo](https://github.com/EDIfly-Indonesia/CIS-2.0/wiki/Incoming-Cargo)
   - [EMPU](https://github.com/EDIfly-Indonesia/CIS-2.0/wiki/EMPU)
   - [Regulated Agent](https://github.com/EDIfly-Indonesia/CIS-2.0/wiki/Regulated-Agent)
+  - [Agent](https://github.com/EDIfly-Indonesia/CIS-2.0/wiki/Cargo-Agent)
