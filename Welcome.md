@@ -21,24 +21,34 @@ Pihak - pihak yang berkepentingan dan berhak menggunakan dokumen ini yaitu:
 <li> <h3> <b>PENGGUNAAN APLIKASI</b> </h3>
 
 Aplikasi ini dapat dijalankan dengan software browser seperti Mozilla Firefox, Google Chrome, Internet Explorer Edge dan lain sebagainya. Dengan alamat URL yang telah di tentukan.
-Maka akan muncul halaman <b>Homepage</b> dan di dalamnya terdapat beberapa menu untuk <b>[Login](#login)</b> pada aplikasi CIS 2.0 (Cargo Integrated System) sebagai berikut.
+Maka akan muncul halaman <b>Homepage</b> dan di dalamnya terdapat beberapa menu untuk <b>[Login](#login-page)</b> pada aplikasi CIS 2.0 (Cargo Integrated System) sebagai berikut.
 
 ![Homepage](https://github.com/EDIfly-Indonesia/CIS-2.0/blob/main/images/01_home_page.png)
 
 <ol type="1">
-<li><b>Halaman Jaster (Jasa Terkait)</b>
-Di halaman jaster terdapat 3 fungsi dan setiap fungsi tersebut, user akan diminta untuk melakukan login terlebih dahulu sebelum masuk ke dalam fungsi tersebut. Berikut ini fungsi dan portal pada halaman Jaster tersebut:
+<li><h3><b>Halaman Jaster (Jasa Terkait)</b></h3>
+Pada halaman jaster, terdapat 3 fungsi yaitu <em> [Dashboard](#dashboard-page), [Cargo Outgoing](#outgoing-page) dan [Cargo Incoming](#incoming-page) </em>. Untuk dapat menggunakan fungsi tersebut pengguna akan diminta untuk melakukan login terlebih dahulu.
 
 <ol type="A">
-<li><span id="login"><b>Portal Login</b></span>
-Untuk mengakses setiap fungsi pada aplikasi ini, pengguna harus memiliki akun yang sudah didaftarkan terlebih dahulu baik itu sebagai admin atau user. Dan pengguna harus memastikan melakukan input **username** dan **password** dengan benar.
+<li><h3 id="login-page"><b>Portal Login</b></h3>
+Untuk mengakses setiap fungsi pada aplikasi ini, pengguna harus memiliki akun yang sudah didaftarkan terlebih dahulu. 
+Pengguna harus memastikan melakukan input <b>username</b> dan <b>password</b> dengan benar.
+<br><br>
+<blockquote><b>Password: Dapat berisi gabungan karakter, numerik ataupun simbol</b></blockquote>
 
 ![Portal Login](https://github.com/EDIfly-Indonesia/CIS-2.0/blob/main/images/02_login_page.png)
 
 </li>
-<li>Fungsi Dashboard</li>
-<li>Fungsi Outgoing</li>
-<li>Fungsi Incoming.</li>
+<li><h3 id="dashboard-page"><b>Fungsi Dashboard</b></h3>
+Dashboard menyajikan informasi mengenai indikator utama dari aktifitas kargo secara sekilas dalam layar tunggal dan berisi beberapa penyajian data/informasi baik (berupa summary data, grafik atau chart),  kemudian berisi personalisasi dan master data termasuk pengguna. 
+<br><br>
+<blockquote>Fungsi dashboard hanya diberikan pada user dengan level supervisor atau admin.</blockquote>
+
+![Dashboard](https://github.com/EDIfly-Indonesia/CIS-2.0/blob/main/images/03_dashboard_page.png)
+
+</li>
+<li><h3 id="outgoing-page"><b>Fungsi Outgoing</b></h3></li>
+<li><h3 id="incoming-page"><b>Fungsi Incoming</b></h3></li>
 </ol>
 </li>
 </ol>
