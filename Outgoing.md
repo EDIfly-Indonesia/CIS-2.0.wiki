@@ -1,3 +1,6 @@
+<h3><b>Fungsi Outgoing</b></h3>
+<blockquote>Fungsi outgoing adalah fungsi dimana proses <em>Capture</em> data berat dari timbangan dan informasi data lainnya yang telah didapat dari data awal yaitu Booking Agent/EMPU. Proses ini dilaksanakan pada saat dilakukannya penimbangan barang. Sebelum masuk ke halaman Outgoing dibutuhkan akses login user Acceptance sesuai Jaster masing-masing. Dalam melakukan proses <em>Weight Capture, AWB dan atau HAWB </em> harus di tetapkan terlebih dahulu.
+</blockquote>
 <ol type="I">
 <li>
 <h4>Langkah-langkah Proses Outgoing</h4>
