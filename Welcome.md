@@ -81,11 +81,11 @@ Diagram ini memberikan informasi penting tentang asal penerbangan dengan volume 
 </li>
 </ol>
 </li>
-<li><h3 id="outgoing-page"><b>Fungsi Outgoing</b></h3>
+<li><h3><b>Fungsi Outgoing</b></h3>
 Fungsi outgoing adalah fungsi dimana proses <em>Capture</em> data berat dari timbangan dan informasi data lainnya yang telah didapat dari data awal yaitu Booking Agent/EMPU. Proses ini dilaksanakan pada saat dilakukannya penimbangan barang. Sebelum masuk ke halaman Outgoing dibutuhkan akses login user Acceptance sesuai Jaster masing-masing. Dalam melakukan proses <em>Weight Capture, AWB dan atau HAWB </em> harus di tetapkan terlebih dahulu.
 <ol type="I">
 <li>
-Langkah-langkah Proses Outgoing
+<h4>Langkah-langkah Proses Outgoing</h4>
 <ol type="1">
 <li>Dengan cara Scan Barcode yang ada di dokumen PTI Online atau bisa juga dengan mengisi manual AWB Number di field nya (Auto check length AWB dan validasi)</li>
 <li>Saat sudah <em>scan</em> maka data-data yang ada di field lain akan terisi otomatis</li>
@@ -103,81 +103,39 @@ Langkah-langkah Proses Outgoing
 </ol>
 </li>
 <li>
-Form Outgoing
+<h4>Form Outgoing</h4>
 
 ![Outgoing Page](https://github.com/EDIfly-Indonesia/CIS-2.0/blob/main/images/06_acceptance_outgoing_page.png)
 
-<html xmlns:o="urn:schemas-microsoft-com:office:office"
-xmlns:w="urn:schemas-microsoft-com:office:word"
-xmlns:m="http://schemas.microsoft.com/office/2004/12/omml"
-xmlns="http://www.w3.org/TR/REC-html40">
 
-<head>
 
-<meta name=ProgId content=Word.Document>
-<meta name=Generator content="Microsoft Word 15">
-<meta name=Originator content="Microsoft Word 15">
-<link rel=File-List
-href="file:///C:/Users/DIGITA~1/AppData/Local/Temp/msohtmlclip1/01/clip_filelist.xml">
-<link rel=themeData
-href="file:///C:/Users/DIGITA~1/AppData/Local/Temp/msohtmlclip1/01/clip_themedata.thmx">
-<link rel=colorSchemeMapping
-href="file:///C:/Users/DIGITA~1/AppData/Local/Temp/msohtmlclip1/01/clip_colorschememapping.xml">
-</head>
-
-<body lang=EN-ID style='tab-interval:36.0pt;word-wrap:break-word'>
-<!--StartFragment-->
-
-<p class=MsoListParagraph style='margin-top:0cm;margin-right:0cm;margin-bottom:
-6.0pt;margin-left:77.95pt;text-indent:-17.85pt;mso-list:l0 level1 lfo1'><![if !supportLists]><b><span
-style='font-family:"Candara",sans-serif;mso-fareast-font-family:Candara;
-mso-bidi-font-family:Candara;mso-ansi-language:EN-ID;mso-fareast-language:EN-ID'><span
-style='mso-list:Ignore'>1.<span style='font:7.0pt "Times New Roman"'>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
-</span></span></span></b><![endif]><b><span style='font-family:"Candara",sans-serif;
-mso-fareast-font-family:"Times New Roman";mso-bidi-font-family:Arial;
-mso-ansi-language:EN-ID;mso-fareast-language:EN-ID'>Area Data Inputan
-Acceptance</span></b><span style='font-family:"Candara",sans-serif;mso-fareast-font-family:
-"Times New Roman";mso-bidi-font-family:Arial;mso-ansi-language:EN-ID;
-mso-fareast-language:EN-ID'><o:p></o:p></span></p>
-
-<p class=MsoListParagraph style='margin-top:0cm;margin-right:0cm;margin-bottom:
-6.0pt;margin-left:77.95pt'><span style='font-family:"Candara",sans-serif;
-mso-fareast-font-family:"Times New Roman";mso-bidi-font-family:Arial;
-mso-ansi-language:EN-ID;mso-fareast-language:EN-ID'>Data yang ada di area ini
-terisi otomatis pada field nya kecuali <b>Field</b> <b>Pallet</b>, dan
-field-field itu diantaranya:<o:p></o:p></span></p>
+Data yang ada di area ini terisi otomatis pada <em>field</em> nya kecuali <b>Field Pallet</b>, dan
+<em>field-field</em> itu diantaranya:
 
 
 
 AWB   (AirWaybill) Number | Nomor   Air waybill yang berisi kode tertentu dan biasanya 3 angka di depan disebut 3   letter codes standar IATA yang memiliki arti kode Airline tertentu
 -- | --
-HAWB   (House AirWaybill) Number | House   AirWaybill yang dikeluarka oleh perusahaan jasa import-export freight   forwarder yang telah mempunyai izin usaha
-Destination | Kota   tujuan pengiriman kargo/barang
-Flight   Number | Kode   Maskapai Penerbangan yang digunakan
-Flight   Date | Tanggal   Penerbangan
-RA (Regulated Agent) | Pilihan   untuk isian Regulated Agent yang digunakan
-EMPU | Pilihan   untuk isian EMPU yang digunakan
-Shipper   Name | Nama   pengirim
-Shipper   Address | Alamat   pengirim
-Consignee   Name | Nama   penerima
-Consignee   Address | Alamat   penerima
-SHC   (Special Handling Code) | Berisikan   Kode khusus yang berstandar IATA untuk komoditas barang/kargo
-Commodity | Keterangan   komoditas/keterangan isi dalam barang
-Pieces | Isian   mengenai
-Weight |  
+HAWB (Host AirWaybill) Number | Host AirWaybill yang dikeluarkan oleh perusahaan jasa import-export freight forwarder yang telah mempunyai izin usaha
+Destination | Kota tujuan pengiriman kargo/barang
+Flight Number | Nomor Penerbangan yang digunakan
+Flight Date | Tanggal Penerbangan
+RA (Regulated Agent) | <em>Regulated Agent</em> yang digunakan
+EMPU | Ekspedisi Muatan Pesawat Udara (EMPU) yang digunakan
+Shipper Name | Nama  pengirim
+Shipper  Address | Alamat pengirim
+Consignee   Name | Nama penerima
+Consignee   Address | Alamat penerima
+SHC   (Special Handling Code) | Berisikan kode penanganan khusus untuk komoditas barang/kargo
+Commodity | Keterangan komoditas/keterangan isi dalam barang
+Pieces | Jumlah barang/kargo
+Weight | Berat barang/kargo 
 Pallet   (Kg)   (tidak otomatis, sesuai pemakaian pallet barang) | Pilihan   berat pallet yang digunakan saat menimbang barang.   Dalam   field Pallet ini, maka secara otomati perhitungan berat akan  dikurangi sebanyak angka berat pilihan palet   yang dipilih (Kg)
-
-
-
-<!--EndFragment-->
-</body>
-
-</html>
 
 </li>
 </ol>
 </li>
-<li><h3 id="incoming-page"><b>Fungsi Incoming</b></h3></li>
+<li><h3><b>Fungsi Incoming</b></h3></li>
 </ol>
 </li>
 </ol>
