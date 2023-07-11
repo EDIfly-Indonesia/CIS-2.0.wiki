@@ -2,6 +2,7 @@
 - [Server Requirements](https://github.com/EDIfly-Indonesia/CIS-2.0/wiki/Server-Requirements)
 - [Tutorial](https://github.com/EDIfly-Indonesia/CIS-2.0/wiki/Tutorial)
   - [Login](https://github.com/EDIfly-Indonesia/CIS-2.0/wiki/Login)
+  - [Dashboard](https://github.com/EDIfly-Indonesia/CIS-2.0/wiki/Dashboard)
   - [Outgoing Cargo](https://github.com/EDIfly-Indonesia/CIS-2.0/wiki/Outgoing)
   - [Incoming Cargo](https://github.com/EDIfly-Indonesia/CIS-2.0/wiki/Welcome#fungsi-incoming)
   - [EMPU](https://github.com/EDIfly-Indonesia/CIS-2.0/wiki/EMPU)
