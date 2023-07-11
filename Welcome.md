@@ -28,7 +28,7 @@ Maka akan muncul halaman <b>Homepage</b> dan di dalamnya terdapat beberapa menu 
 
 <ol type="1">
 <li><h3><b>Halaman Jaster (Jasa Terkait)</b></h3>
-Pada halaman jaster, terdapat 3 fungsi yaitu <em><a href="#dashboard-page"> Dashboard</a>, <a href="#outgoing-page">Outgoing</a> dan <a href="#incoming-page">Incoming</a></em>. Untuk dapat menggunakan fungsi tersebut pengguna akan diminta untuk melakukan <a href="login-page">login</a> terlebih dahulu.
+Pada halaman jaster, terdapat 3 fungsi yaitu <em><a href="#fungsi-dashboard"> Dashboard</a>, <a href="#fungsi-outgoing">Outgoing</a> dan <a href="#fungsi-incoming">Incoming</a></em>. Untuk dapat menggunakan fungsi tersebut pengguna akan diminta untuk melakukan <a href="login-page">login</a> terlebih dahulu.
 
 <ol type="A">
 <li><h3 id="login-page"><b>Portal Login</b></h3>
@@ -228,7 +228,8 @@ Keterangan gambar
 </table>
 </ol>
 
-<li>Tombol Detail
+<li>Tombol Detail <img src="https://github.com/EDIfly-Indonesia/CIS-2.0/blob/main/images/26_button_detail.png" width="70")
+
 <br>Tombol untuk melakukan input detail barang per koli atau gabungan dari beberapa koli. Selanjutnya akan muncul halaman untuk input detail barang seperti gambar di bawah ini:
 
 ![Display Weighing Accentance Detail](https://github.com/EDIfly-Indonesia/CIS-2.0/blob/main/images/09_display_weighing_acceptance_detail_button.png)
@@ -237,7 +238,7 @@ Keterangan gambar
 - Klik tombol Close jika sudah selesai
 </li>
 
-<li>Tombol Volume
+<li>Tombol Volume <img src="https://github.com/EDIfly-Indonesia/CIS-2.0/blob/main/images/27_button_volume.png" width="70")
 <br>Tombol untuk melakukan inputan manual volume barang. Selanjutnya akan muncul halaman untuk input volume barang seperti di bawah ini:
 
 ![Display Weighing Accentance Detail Volume](https://github.com/EDIfly-Indonesia/CIS-2.0/blob/main/images/10_display_weighing_acceptance_volume_button.png)
