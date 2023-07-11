@@ -86,6 +86,7 @@ Fungsi outgoing adalah fungsi dimana proses <em>Capture</em> data berat dari tim
 <ol type="I">
 <li>
 <h4>Langkah-langkah Proses Outgoing</h4>
+
 <ol type="1">
 <li>Dengan cara Scan Barcode yang ada di dokumen PTI Online atau bisa juga dengan mengisi manual AWB Number di field nya (Auto check length AWB dan validasi)</li>
 <li>Saat sudah <em>scan</em> maka data-data yang ada di field lain akan terisi otomatis</li>
@@ -107,12 +108,13 @@ Fungsi outgoing adalah fungsi dimana proses <em>Capture</em> data berat dari tim
 
 ![Outgoing Page](https://github.com/EDIfly-Indonesia/CIS-2.0/blob/main/images/06_acceptance_outgoing_page.png)
 
+Keterangan gambar Acceptance Outgoing
 
+<ol type="1">
+<li>Kolom Input <em>Acceptance</em></li>
 
-Data yang ada di area ini terisi otomatis pada <em>field</em> nya kecuali <b>Field Pallet</b>, dan
-<em>field-field</em> itu diantaranya:
-
-
+Data yang ada di kolom input ini akan terisi secara otomatis pada kolomnya kecuali <b>kolom input Pallet</b>, dan
+kolom-kolom input itu diantaranya:
 
 AWB   (AirWaybill) Number | Nomor   Air waybill yang berisi kode tertentu dan biasanya 3 angka di depan disebut 3   letter codes standar IATA yang memiliki arti kode Airline tertentu
 -- | --
@@ -130,8 +132,129 @@ SHC   (Special Handling Code) | Berisikan kode penanganan khusus untuk komoditas
 Commodity | Keterangan komoditas/keterangan isi dalam barang
 Pieces | Jumlah barang/kargo
 Weight | Berat barang/kargo 
-Pallet   (Kg)   (tidak otomatis, sesuai pemakaian pallet barang) | Pilihan   berat pallet yang digunakan saat menimbang barang.   Dalam   field Pallet ini, maka secara otomati perhitungan berat akan  dikurangi sebanyak angka berat pilihan palet   yang dipilih (Kg)
+Pallet   (Kg)   (tidak otomatis, sesuai pemakaian pallet barang) | Pilihan berat pallet yang digunakan saat menimbang barang. Dalam kolom input Pallet ini, maka secara otomatis perhitungan berat akan  dikurangi sebanyak jumlah berat pilihan palet yang dipilih (Kg)
 
+<li>Display Weighing Acceptance</li>
+
+Data yang ditampilkan berasal dari data yang tersimpan di database yang berasal dari proses awal (airlines dan data integrasi) dan pemicunya berasal dari nomor AirWayBill.
+
+![Display Weighing Acceptance](https://github.com/EDIfly-Indonesia/CIS-2.0/blob/main/images/07_display_weighing_acceptance_page.png)
+
+Keterangan gambar :
+ 
+<table>
+<tr>
+  <td>Berat Barang</td>
+  <td>Jumlah berat barang secara otomatis yang ada di atas timbangan</td> 
+</tr>
+<tr>
+  <td>Logo A / M</td>
+  <td>Menunjukan tipe get weighing secara <em>Automatic (A)</em> dan <em>Manual (M)</em> 
+  <br><b>Automatic</b>: kolom input <em>weight</em> akan <em>disable</em> dan akan mengikuti berat riil 
+  <br><b>Manual</b>: kolom input <em>weight</em> bisa diinput secara manual (kondisi khusus dan membutuhkan akses supervisor) </td>
+</tr>
+<tr>
+ <td>Book Pcs</td>
+ <td>Jumlah pieces/koli yang dipesan dari agent/empu</td>
+</tr>
+<tr>
+ <td>Book Kgs</td>
+ <td>Jumlah berat barang yang dipesan dari agent/empu</td>
+</tr>
+<tr>
+  <td>Real Pcs</td>
+  <td>Jumlah pieces/koli final secara riil</td>
+</tr>
+<tr>
+  <td>Real Kgs</td>
+  <td>Jumlah berat barang final secara riil</td>
+</tr>
+</table>
+
+<li>Area Partial list dan Dimension list</li>
+<br>
+Display <em>partial list</em> dan <em>dimension list</em> yang didapatkan dari kolom input partial dan kolom input volume barang (manual) atau secara otomatis dari autodimensi.
+
+![Display Weighing Acceptance](https://github.com/EDIfly-Indonesia/CIS-2.0/blob/main/images/08_display_weighing_acceptance_page.png)
+
+Keterangan gambar
+<ol type="a">
+<li><b>Partial List</b>, informasi detail jumlah berat barang per koli</li>
+<table>
+<tr>
+  <td>Mode</td>
+  <td></td> 
+</tr>
+<tr>
+  <td>Pallet</td>
+  <td></td>
+</tr>
+<tr>
+ <td>Pieces</td>
+ <td>Jumlah pieces/koli yang ditentukan pada saat input</td>
+</tr>
+<tr>
+ <td>Weight</td>
+ <td>Jumlah berat barang yang ditentukan pada saat input</td>
+</tr>
+<tr>
+  <td>Act</td>
+  <td>Aksi untuk menghapus data dari <em>partial list</em></td>
+</tr>
+</table>
+
+<li><b>Dimension List</b>, informasi detail volume barang per pallet</li>
+<table>
+<tr>
+  <td>L</td>
+  <td><em>Length</em>, ukuran panjang barang</td> 
+</tr>
+<tr>
+  <td>W</td>
+  <td><em>Width</em>, ukuran lebar barang</td>
+</tr>
+<tr>
+ <td>H</td>
+ <td><em>Heigth</em>, ukuran tinggi barang</td>
+</tr>
+<tr>
+ <td>P</td>
+ <td><em>Pieces</em>, jumlah koli barang</td>
+</tr>
+<tr>
+  <td>Act</td>
+  <td>Aksi untuk menghapus data dari <em>volume list</em></td>
+</tr>
+</table>
+</ol>
+
+<li>Tombol Detail
+<br>Tombol untuk melakukan input detail barang per koli atau gabungan dari beberapa koli. Selanjutnya akan muncul halaman untuk input detail barang seperti gambar di bawah ini:
+
+![Display Weighing Accentance Detail](https://github.com/EDIfly-Indonesia/CIS-2.0/blob/main/images/09_display_weighing_acceptance_detail_button.png)
+- Masukkan jumlah koli pada kolom input pieces dan jumlah berat barang/kargo pada kolom input weight
+- Klik tombol Save untuk menyimpan, data yang telah diinput akan tersimpan dan tampil pada detail list
+- Klik tombol Close jika sudah selesai
+</li>
+
+<li>Tombol Volume
+<br>Tombol untuk melakukan inputan manual volume barang. Selanjutnya akan muncul halaman untuk input volume barang seperti di bawah ini:
+
+![Display Weighing Accentance Detail Volume](https://github.com/EDIfly-Indonesia/CIS-2.0/blob/main/images/10_display_weighing_acceptance_volume_button.png)
+
+- Input jumlah pieces/koli yang ingin diinput volumenya dan kemudian input Panjang x lebar x tinggi barang
+- Klik tombol Save untuk menyimpan, data yang telah diinput akan tersimpan dan tampil pada volume list
+- Klik Tombol Close jika sudah selesai
+
+</li>
+<li>Tombol Process 
+<br>Tombol ini berfungsi untuk menyimpan semua data yang telah terisi di halaman acceptance outgoing, dan AWB number menjadi <em>primary key</em> untuk data tersebut
+</li>
+<li>Tombol Clear
+<br>Tombol ini berfungsi untuk menghilangkan semua data input yang telah terisi di halaman acceptance outgoing (reset kolom input)
+</li>
+
+</ol>
 </li>
 </ol>
 </li>
