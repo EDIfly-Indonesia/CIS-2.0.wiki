@@ -1,3 +1,5 @@
+[Home](https://github.com/EDIfly-Indonesia/CIS-2.0/wiki) > [Tutorial](https://github.com/EDIfly-Indonesia/CIS-2.0/wiki/Tutorial) > EMPU
+
 # Ekspedisi Muatan Pesawat Udara
 
 ### Cargo Plan
