@@ -1,4 +1,5 @@
-<h3><b>Fungsi Outgoing</b></h3>
+[Home](https://github.com/EDIfly-Indonesia/CIS-2.0/wiki) > [Tutorial](https://github.com/EDIfly-Indonesia/CIS-2.0/wiki/Tutorial) > Outgoing
+
 <blockquote>Fungsi outgoing adalah fungsi dimana proses <em>Capture</em> data berat dari timbangan dan informasi data lainnya yang telah didapat dari data awal yaitu Booking Agent/EMPU. Proses ini dilaksanakan pada saat dilakukannya penimbangan barang. Sebelum masuk ke halaman Outgoing dibutuhkan akses login user Acceptance sesuai Jaster masing-masing. Dalam melakukan proses <em>Weight Capture, AWB dan atau HAWB </em> harus di tetapkan terlebih dahulu.
 </blockquote>
 <ol type="I">
