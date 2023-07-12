@@ -1,3 +1,5 @@
+[Home](https://github.com/EDIfly-Indonesia/CIS-2.0/wiki) > [Tutorial](https://github.com/EDIfly-Indonesia/CIS-2.0/wiki/Tutorial) > Incoming
+
 > Merupakan proses dimana data barang / kargo yang diterima di terminal kargo tujuan dimulai dari kegiatan *unloading* atau bongkar muat barang dan *storage* sampai barang tersebut diterima oleh pihak penerima/*consignee*.
 
 Menu utama pada fungsi Incoming adalah : 
