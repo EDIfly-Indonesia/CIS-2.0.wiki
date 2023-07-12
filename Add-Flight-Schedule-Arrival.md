@@ -1,3 +1,6 @@
+[Home](https://github.com/EDIfly-Indonesia/CIS-2.0/wiki) > [Tutorial](https://github.com/EDIfly-Indonesia/CIS-2.0/wiki/Tutorial) > 
+[Incoming](https://github.com/EDIfly-Indonesia/CIS-2.0/wiki/Incoming) > + Flight Schedule Arrival
+
 # Membuat Flight Schedule Arrival 
 
 - Tekan tombol ![Add Flight Schedule Arrival](https://github.com/EDIfly-Indonesia/CIS-2.0/blob/main/images/30_button_add_arrival.png)
