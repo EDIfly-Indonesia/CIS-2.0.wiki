@@ -85,8 +85,8 @@ Halaman *Booking* adalah sebuah halaman yang menyediakan informasi terkait denga
 
 1. Klik tombol
 2. ![Form Reserve Incoming Cargo](https://github.com/EDIfly-Indonesia/CIS-2.0/blob/main/images/88_form_reserve_cargo.png)
-    a.	Isi Nomor Airway Bill.
-    b.	Pilih airport *Origin* sesuai dengan kota asal penerbangan.
-    c.	Pilih EMPU yang digunakan.
-    d.	Klik tombol *Save* untuk menyimpan perubahan.
+    - Isi Nomor Airway Bill.
+    - Pilih airport *Origin* sesuai dengan kota asal penerbangan.
+    - Pilih EMPU yang digunakan.
+    - Klik tombol *Save* untuk menyimpan perubahan.
 
