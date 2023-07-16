@@ -26,7 +26,7 @@ Adapun pentingnya memasukkan email dan password dengan benar adalah untuk memast
 6. Klik tombol ![Registrasi](https://github.com/EDIfly-Indonesia/CIS-2.0/blob/main/images/73_button_register.png) atau tekan tombol enter pada <em>keyboard</em> untuk melanjutkan registrasi ke dalam Aplikasi CIS 2.0 (Cargo Integrated System).
 
 <video width="320" height="240" controls>
-  <source src="https://github.com/EDIfly-Indonesia/CIS-2.0/blob/main/videos/web_portal_register.mp4" type="video/mp4">
+  <source src="https://www.youtube.com/watch?v=4yu-CzryM0Y" type="video/mp4">
   Your browser does not support the video tag.
 </video>
 
