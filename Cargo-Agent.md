@@ -16,14 +16,14 @@ Adapun pentingnya memasukkan email dan password dengan benar adalah untuk memast
 
 
 <h5>Langkah-langkah melakukan pendaftaran pengguna aplikasi CIS 2.0 :</h5>
-<ol type="1">
-<li>Klik link <em>Register</em></li>
-<li>Setelah itu akan tampil halaman untuk melakukan pendaftaran. <img src="https://github.com/EDIfly-Indonesia/CIS-2.0/blob/main/images/72_register_page.png" alt="Formulir Registrasi" title="Formulir Registrasi">.</li>
-<li>Masukkan alamat email yang valid dan password kedalam kolom input yang tersedia.</li>
-<li>Masukkan kembali password pada kolom input konfirmasi password.</li>
-<li>Lakukan verifikasi <em>captcha</em> dengan mencentang <em>I'm not a robot</em>. <img src="https://github.com/EDIfly-Indonesia/CIS-2.0/blob/main/images/70_recaptcha.png" alt="Captcha" title="Captcha">.</li>
-<li>Klik tombol <img src="https://github.com/EDIfly-Indonesia/CIS-2.0/blob/main/images/73_button_register.png" alt="Registrasi" title="Registrasi"> atau tekan tombol enter pada <em>keyboard</em> untuk melanjutkan registrasi ke dalam Aplikasi CIS 2.0 (Cargo Integrated System).</li>
-</ol>
+
+
+1. Klik link <em>Register</em>
+2. Setelah itu akan tampil halaman untuk melakukan pendaftaran. ![Formulir Registrasi](https://github.com/EDIfly-Indonesia/CIS-2.0/blob/main/images/72_register_page.png).
+3. Masukkan alamat email yang valid dan password kedalam kolom input yang tersedia.
+4. Masukkan kembali password pada kolom input konfirmasi password.
+5. Lakukan verifikasi <em>captcha</em> dengan mencentang <em>I'm not a robot</em>. ![Captcha](https://github.com/EDIfly-Indonesia/CIS-2.0/blob/main/images/70_recaptcha.png).
+6. Klik tombol ![Registrasi](https://github.com/EDIfly-Indonesia/CIS-2.0/blob/main/images/73_button_register.png) atau tekan tombol enter pada <em>keyboard</em> untuk melanjutkan registrasi ke dalam Aplikasi CIS 2.0 (Cargo Integrated System).
 
 <h2> B.	<em>Sidebar Menu</em></h2>
 
@@ -42,7 +42,23 @@ Halaman *Booking* adalah sebuah halaman yang menyediakan informasi terkait denga
 ![Booking List](https://github.com/EDIfly-Indonesia/CIS-2.0/blob/main/images/75_booking_list.png)
 
 1. **Booking List**: tabel yang berisi daftar pemesanan berdasarkan nomor Airway Bill.
-1. **Airway Bill Number Search**: kolom pencarian untuk mencari data booking menggunakan nomor Airway Bill.
-1. **Create Booking**: tombol untuk pembuatan *booking*.
-1. **Filter**: tombol untuk membuka formulir penyaringan data.
-1. **Tombol Action**: untuk membuka pilihan menu print barcode dan print PTI.
+2. **Airway Bill Number Search**: kolom pencarian untuk mencari data booking menggunakan nomor Airway Bill.
+3. **Create Booking**: tombol untuk pembuatan *booking*.
+4. **Filter**: tombol untuk membuka formulir penyaringan data.
+5. **Action**: tombol untuk membuka pilihan menu print barcode dan print PTI.
+
+<h5>Langkah-langkah membuat <em>Booking</em>:</h5>
+
+1.	Klik Tombol ![Create Booking](https://github.com/EDIfly-Indonesia/CIS-2.0/blob/main/images/76_button_create_booking.png) untuk membuka form pembuatan booking. ![Form Booking](https://github.com/EDIfly-Indonesia/CIS-2.0/blob/main/images/77_form_create_booking.png)
+2.	Masukan nomor Airway Bill pada kolom input AWB Number. 
+3.	Masukan airport tujuan pada kolom input *Destination*. 
+4.	Klik icon pesawat yang ada pada kolom input *Flight Number* untuk membuka menu pilihan nomor penerbangan yang tersedia. Lakukan pencarian nomor penerbangan dan pilih nomor penerbangan yang sesuai.
+5.	Masukan tanggal penerbangan pada kolom input *Flight Date*.
+6.	Masukan jumlah koli pada kolom input *Pieces* dan berat pada kolom input *Weight*.
+7.	Pilih Jenis Komoditi barang yang akan dikirim pada kolom input *Commodity*.
+8.	Pilih jasa *Regulated Agent* pada kolom input RA dan Ekspedisi Muatan Pesawat Udara yang akan digunakan pada kolom input Empu.
+9.	Isi nama pengirim pada pada kolom input *Shipper Name* dan alamat pengirim pada kolom input *Shipper Address*.
+10.	Isi nama penerima pada kolom input *Consignee Name* dan alamat penerima pada kolom input *Consignee Address*.
+11.	![Back](https://github.com/EDIfly-Indonesia/CIS-2.0/blob/main/images/80_button_back.png) untuk kembali ke halaman booking.
+12.	![Clear](https://github.com/EDIfly-Indonesia/CIS-2.0/blob/main/images/79_button_clear.png) untuk menghapus semua kolom input formulir.
+13.	![Process](https://github.com/EDIfly-Indonesia/CIS-2.0/blob/main/images/78_button_process.png) untuk melanjutkan proses pembuatan booking.
