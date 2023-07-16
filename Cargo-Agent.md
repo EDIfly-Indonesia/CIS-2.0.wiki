@@ -25,6 +25,11 @@ Adapun pentingnya memasukkan email dan password dengan benar adalah untuk memast
 5. Lakukan verifikasi <em>captcha</em> dengan mencentang <em>I'm not a robot</em>. ![Captcha](https://github.com/EDIfly-Indonesia/CIS-2.0/blob/main/images/70_recaptcha.png).
 6. Klik tombol ![Registrasi](https://github.com/EDIfly-Indonesia/CIS-2.0/blob/main/images/73_button_register.png) atau tekan tombol enter pada <em>keyboard</em> untuk melanjutkan registrasi ke dalam Aplikasi CIS 2.0 (Cargo Integrated System).
 
+<video width="320" height="240" controls>
+  <source src="https://github.com/EDIfly-Indonesia/CIS-2.0/blob/main/videos/web_portal_register.mp4" type="video/mp4">
+  Your browser does not support the video tag.
+</video>
+
 <h2> B.	<em>Sidebar Menu</em></h2>
 
 *Sidebar Menu*, juga dikenal sebagai menu samping. Adalah daftar halaman yang terletak di sebelah kiri lapisan antarmuka CIS 2.0. *Sidebar Menu* berfungsi sebagai navigasi yang memudahkan pengguna untuk beralih antar halaman. Dalam konteks yang disebutkan, *Sidebar Menu* memiliki tiga halaman utama berikut:
