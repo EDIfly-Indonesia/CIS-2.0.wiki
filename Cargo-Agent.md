@@ -25,7 +25,7 @@ Adapun pentingnya memasukkan email dan password dengan benar adalah untuk memast
 5. Lakukan verifikasi <em>captcha</em> dengan mencentang <em>I'm not a robot</em>. ![Captcha](https://github.com/EDIfly-Indonesia/CIS-2.0/blob/main/images/70_recaptcha.png).
 6. Klik tombol ![Registrasi](https://github.com/EDIfly-Indonesia/CIS-2.0/blob/main/images/73_button_register.png) atau tekan tombol enter pada <em>keyboard</em> untuk melanjutkan registrasi ke dalam Aplikasi CIS 2.0 (Cargo Integrated System).
 
-<a href="https://youtu.be/W-mcTovntjw" alt="Register" title="Register"><img src="https://github.com/EDIfly-Indonesia/CIS-2.0/blob/main/images/youtube_thumbnail_register.png" width="360"></a>
+<a href="https://youtu.be/W-mcTovntjw" alt="Register" title="Register"><img src="https://github.com/EDIfly-Indonesia/CIS-2.0/blob/main/images/youtube_thumbnail_register.png" width="480"></a>
 
 <h2> B.	<em>Sidebar Menu</em></h2>
 
@@ -64,3 +64,9 @@ Halaman *Booking* adalah sebuah halaman yang menyediakan informasi terkait denga
 11.	![Back](https://github.com/EDIfly-Indonesia/CIS-2.0/blob/main/images/80_button_back.png) untuk kembali ke halaman booking.
 12.	![Clear](https://github.com/EDIfly-Indonesia/CIS-2.0/blob/main/images/79_button_clear.png) untuk menghapus semua kolom input formulir.
 13.	![Process](https://github.com/EDIfly-Indonesia/CIS-2.0/blob/main/images/78_button_process.png) untuk melanjutkan proses pembuatan booking.
+
+<h5>Langkah-langkah mencetak Barcode atau Pemberitahuan Tentang Isi (PTI) :</h5>
+
+1. Klik tombol *Action* dari daftar booking.
+2. Klik tombol Print Barcode atau Print PTI. ![Print Barcode](https://github.com/EDIfly-Indonesia/CIS-2.0/blob/main/images/82_print_options.png)
+3. Pastikan anda memilih printer yang tepat sebelum melakukan Print Barcode atau PTI.  ![Print Barcode](https://github.com/EDIfly-Indonesia/CIS-2.0/blob/main/images/84_print_barcode_dialog.png) ![Print PTI](https://github.com/EDIfly-Indonesia/CIS-2.0/blob/main/images/85_print_pti_dialog.png) 
