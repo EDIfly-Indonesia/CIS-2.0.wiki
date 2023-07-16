@@ -1,6 +1,6 @@
 [Home](https://github.com/EDIfly-Indonesia/CIS-2.0/wiki) > [Tutorial](https://github.com/EDIfly-Indonesia/CIS-2.0/wiki/Tutorial) > Cargo Agent
 
-A. # Halaman Login dan Registrasi
+A. ##Halaman Login dan Registrasi
 
 ![Halaman Login](https://github.com/EDIfly-Indonesia/CIS-2.0/blob/main/images/69_login_page.png)
 
@@ -15,3 +15,7 @@ Langkah-langkah masuk ke aplikasi :
 2. Lakukan verifikasi *captcha* dengan mencentang *I'm not a robot*. ![Captcha](https://github.com/EDIfly-Indonesia/CIS-2.0/blob/main/images/70_recaptcha.png).
 3. Klik tombol  ![Login](https://github.com/EDIfly-Indonesia/CIS-2.0/blob/main/images/71_button_login.png)
 
+
+Langkah-langkah melakukan pendaftaran pengguna aplikasi CIS 2.0 :
+1. Klik tombol ![Registrasi](https://github.com/EDIfly-Indonesia/CIS-2.0/blob/main/images/73_button_register.png)
+2. Setelah itu akan tampil halaman untuk melakukan pendaftaran. ![Formulir Registrasi](https://github.com/EDIfly-Indonesia/CIS-2.0/blob/main/images/72_register_page.png)
