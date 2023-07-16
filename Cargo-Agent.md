@@ -1,6 +1,6 @@
 [Home](https://github.com/EDIfly-Indonesia/CIS-2.0/wiki) > [Tutorial](https://github.com/EDIfly-Indonesia/CIS-2.0/wiki/Tutorial) > Cargo Agent
 
-A. <h2>Halaman Login dan Registrasi</h2>
+<h2> A. Halaman Login dan Registrasi</h2>
 
 ![Halaman Login](https://github.com/EDIfly-Indonesia/CIS-2.0/blob/main/images/69_login_page.png)
 
@@ -15,19 +15,21 @@ Adapun pentingnya memasukkan email dan password dengan benar adalah untuk memast
 
 
 <h5>Langkah-langkah melakukan pendaftaran pengguna aplikasi CIS 2.0 :</h5>
-1. Klik link *Register*
-2. Setelah itu akan tampil halaman untuk melakukan pendaftaran. ![Formulir Registrasi](https://github.com/EDIfly-Indonesia/CIS-2.0/blob/main/images/72_register_page.png).
-3. Masukkan alamat email yang valid dan password kedalam kolom input yang tersedia.
-4. Masukkan kembali password pada kolom input konfirmasi password.
-5. Lakukan verifikasi *captcha* dengan mencentang *I'm not a robot*. ![Captcha](https://github.com/EDIfly-Indonesia/CIS-2.0/blob/main/images/70_recaptcha.png).
-6. Klik tombol ![Registrasi](https://github.com/EDIfly-Indonesia/CIS-2.0/blob/main/images/73_button_register.png) atau tekan tombol enter pada *keyboard* untuk melanjutkan registrasi ke dalam Aplikasi CIS 2.0 (Cargo Integrated System).
+<ol type="1">
+<li>Klik link <em>Register</em></li>
+<li>Setelah itu akan tampil halaman untuk melakukan pendaftaran. <img src="https://github.com/EDIfly-Indonesia/CIS-2.0/blob/main/images/72_register_page.png" alt="Formulir Registrasi" title="Formulir Registrasi">.</li>
+<li>Masukkan alamat email yang valid dan password kedalam kolom input yang tersedia.</li>
+<li>Masukkan kembali password pada kolom input konfirmasi password.</li>
+<li>Lakukan verifikasi <em>captcha</em> dengan mencentang <em>I'm not a robot</em>. <img src="https://github.com/EDIfly-Indonesia/CIS-2.0/blob/main/images/70_recaptcha.png" alt="Captcha" title="Captcha">.</li>
+<li>Klik tombol <img src="https://github.com/EDIfly-Indonesia/CIS-2.0/blob/main/images/73_button_register.png" alt="Registrasi" title="Registrasi"> atau tekan tombol enter pada <em>keyboard</em> untuk melanjutkan registrasi ke dalam Aplikasi CIS 2.0 (Cargo Integrated System).</li>
+</ol>
 
+<h2> B.	<em>Sidebar Menu</em></h2>
+<em>Sidebar Menu</em>, juga dikenal sebagai menu samping. Adalah daftar halaman yang terletak di sebelah kiri lapisan antarmuka CIS 2.0. <em>Sidebar Menu</em> berfungsi sebagai navigasi yang memudahkan pengguna untuk beralih antar halaman. Dalam konteks yang disebutkan, <em>Sidebar Menu</em> mencakup tiga halaman utama berikut:
 
-B.	<h2>*Sidebar Menu* untuk Navigasi Halaman</h2>
-*Sidebar menu*, juga dikenal sebagai menu samping. Adalah daftar halaman yang terletak di sebelah kiri lapisan antarmuka CIS 2.0. *Sidebar menu* berfungsi sebagai navigasi yang memudahkan pengguna untuk beralih antar halaman. Dalam konteks yang disebutkan, *Sidebar menu* mencakup tiga halaman utama berikut:
-    1.	**Halaman Booking**: halaman ini berfungsi untuk mengelola proses pemesanan atau booking. 
-    2.	**Halaman Reservasi Kargo**: halaman ini didedikasikan untuk reservasi kargo. 
-    3.	**Halaman Tracking**: halaman ini memberikan fitur pelacakan pengiriman. 
+1.	**Halaman Booking**: halaman ini berfungsi untuk mengelola proses pemesanan atau booking. 
+2.	**Halaman Reservasi Kargo**: halaman ini didedikasikan untuk reservasi kargo. 
+3.	**Halaman Tracking**: halaman ini memberikan fitur pelacakan pengiriman. 
 
 ![Sidebar Menu](https://github.com/EDIfly-Indonesia/CIS-2.0/blob/main/images/74_sidebar_menu_agent.png).
 
