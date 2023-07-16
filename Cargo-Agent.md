@@ -26,12 +26,16 @@ Adapun pentingnya memasukkan email dan password dengan benar adalah untuk memast
 </ol>
 
 <h2> B.	<em>Sidebar Menu</em></h2>
-<em>Sidebar Menu</em>, juga dikenal sebagai menu samping. Adalah daftar halaman yang terletak di sebelah kiri lapisan antarmuka CIS 2.0. <em>Sidebar Menu</em> berfungsi sebagai navigasi yang memudahkan pengguna untuk beralih antar halaman. Dalam konteks yang disebutkan, <em>Sidebar Menu</em> mencakup tiga halaman utama berikut:
 
-1.	**Halaman Booking**: halaman ini berfungsi untuk mengelola proses pemesanan atau booking. 
-2.	**Halaman Reservasi Kargo**: halaman ini didedikasikan untuk reservasi kargo. 
-3.	**Halaman Tracking**: halaman ini memberikan fitur pelacakan pengiriman. 
+*Sidebar Menu*, juga dikenal sebagai menu samping. Adalah daftar halaman yang terletak di sebelah kiri lapisan antarmuka CIS 2.0. *Sidebar Menu* berfungsi sebagai navigasi yang memudahkan pengguna untuk beralih antar halaman. Dalam konteks yang disebutkan, *Sidebar Menu* memiliki tiga halaman utama berikut:
+
+1.	**Halaman Booking**: halaman ini berfungsi untuk mengelola proses pemesanan atau *booking*. 
+2.	**Halaman Reservasi Kargo**: halaman ini untuk melihat *reserve incoming cargo*. 
+3.	**Halaman Tracking**: halaman ini untuk melakukan pelacakan pengiriman barang/kargo. 
 
 ![Sidebar Menu](https://github.com/EDIfly-Indonesia/CIS-2.0/blob/main/images/74_sidebar_menu_agent.png).
 
 
+<h2>C.	Halaman Booking </h2>
+
+Halaman *Booking* adalah sebuah halaman yang menyediakan informasi terkait dengan booking, termasuk daftar booking, status booking, detail dari setiap booking, dan informasi lainnya. Halaman ini juga memiliki menu yang memungkinkan pengguna untuk membuat booking jika mereka sudah memiliki nomor Airway Bill.
