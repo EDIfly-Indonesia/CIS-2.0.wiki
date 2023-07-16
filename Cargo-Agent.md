@@ -1,10 +1,8 @@
 [Home](https://github.com/EDIfly-Indonesia/CIS-2.0/wiki) > [Tutorial](https://github.com/EDIfly-Indonesia/CIS-2.0/wiki/Tutorial) > Cargo Agent
 
-A. ##Halaman Login dan Registrasi
+##Halaman Login dan Registrasi
 
 ![Halaman Login](https://github.com/EDIfly-Indonesia/CIS-2.0/blob/main/images/69_login_page.png)
-
-Agar dapat mengakses aplikasi ini atau setiap fungsinya, diperlukan pendaftaran user dan password terlebih dahulu, baik sebagai admin maupun user. Penting bagi pengguna untuk memastikan bahwa pengguna memasukkan email dan password dengan benar.
 
 Untuk dapat menggunakan aplikasi ini, pengguna harus mendaftarkan diri menggunakan alamat email yang valid. Email ini akan digunakan sebagai identifikasi pengguna saat login ke dalam aplikasi. *Role* admin dan *role* pengguna biasa akan memiliki akses yang berbeda tergantung pada peran dan izin yang telah ditetapkan.
 
@@ -18,4 +16,8 @@ Langkah-langkah masuk ke aplikasi :
 
 Langkah-langkah melakukan pendaftaran pengguna aplikasi CIS 2.0 :
 1. Klik tombol ![Registrasi](https://github.com/EDIfly-Indonesia/CIS-2.0/blob/main/images/73_button_register.png)
-2. Setelah itu akan tampil halaman untuk melakukan pendaftaran. ![Formulir Registrasi](https://github.com/EDIfly-Indonesia/CIS-2.0/blob/main/images/72_register_page.png)
+2. Setelah itu akan tampil halaman untuk melakukan pendaftaran. ![Formulir Registrasi](https://github.com/EDIfly-Indonesia/CIS-2.0/blob/main/images/72_register_page.png).
+3. Masukkan alamat email yang valid dan password kedalam kolom input yang tersedia.
+4. Masukkan kembali password pada kolom input konfirmasi password.
+5. Lakukan verifikasi *captcha* dengan mencentang *I'm not a robot*. ![Captcha](https://github.com/EDIfly-Indonesia/CIS-2.0/blob/main/images/70_recaptcha.png).
+6. Klik tombol ![Registrasi](https://github.com/EDIfly-Indonesia/CIS-2.0/blob/main/images/73_button_register.png) atau tekan tombol enter pada *keyboard* untuk melanjutkan registrasi ke dalam Aplikasi CIS 2.0 (Cargo Integrated System).
