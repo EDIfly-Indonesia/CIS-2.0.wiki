@@ -41,8 +41,8 @@ Adapun pentingnya memasukkan email dan password dengan benar adalah untuk memast
 Halaman *Booking* adalah sebuah halaman yang menyediakan informasi terkait dengan booking, termasuk daftar booking, status booking, detail dari setiap booking, dan informasi lainnya. Halaman ini juga memiliki menu yang memungkinkan pengguna untuk membuat booking jika mereka sudah memiliki nomor Airway Bill.
 ![Booking List](https://github.com/EDIfly-Indonesia/CIS-2.0/blob/main/images/75_booking_list.png)
 
-> **Booking List**: tabel yang berisi daftar pemesanan berdasarkan nomor Airway Bill.
-> **Airway Bill Number Search**: kolom pencarian untuk mencari data booking menggunakan nomor Airway Bill.
-> **Create Booking**: tombol untuk pembuatan *booking*.
-> **Filter**: tombol untuk membuka formulir penyaringan data.
-> **Tombol Action**: untuk membuka pilihan menu print barcode dan print PTI.
+1. **Booking List**: tabel yang berisi daftar pemesanan berdasarkan nomor Airway Bill.
+1. **Airway Bill Number Search**: kolom pencarian untuk mencari data booking menggunakan nomor Airway Bill.
+1. **Create Booking**: tombol untuk pembuatan *booking*.
+1. **Filter**: tombol untuk membuka formulir penyaringan data.
+1. **Tombol Action**: untuk membuka pilihan menu print barcode dan print PTI.
