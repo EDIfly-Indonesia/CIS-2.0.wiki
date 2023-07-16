@@ -70,3 +70,23 @@ Halaman *Booking* adalah sebuah halaman yang menyediakan informasi terkait denga
 1. Klik tombol *Action* dari daftar booking.
 2. Klik tombol Print Barcode atau Print PTI. ![Print Barcode](https://github.com/EDIfly-Indonesia/CIS-2.0/blob/main/images/82_print_options.png)
 3. Pastikan anda memilih printer yang tepat sebelum melakukan Print Barcode atau PTI.  ![Print Barcode](https://github.com/EDIfly-Indonesia/CIS-2.0/blob/main/images/84_print_barcode_dialog.png) ![Print PTI](https://github.com/EDIfly-Indonesia/CIS-2.0/blob/main/images/85_print_pti_dialog.png) 
+4. Klik tombol print untuk melanjutkan.
+
+<h2>D.	<em>Reserve Cargo</em></h2>
+
+*Reserve Cargo* adalah halaman yang menampilkan semua informasi tentang *reserve incoming cargo* seperti daftar reservasi, status reservasi, detail dari setiap reservasi dan informasi lainnya yang terkait dengan reservasi. Pada halaman ini juga terdapat menu untuk membuat reservasi jika sudah mempunyai nomor Airway Bill.
+![Reserve Incoming Cargo](https://github.com/EDIfly-Indonesia/CIS-2.0/blob/main/images/86_reserve_incoming_cargo.png)
+
+1.	**AWB Number Search**: kolom untuk mencari data *reserve incoming cargo* berdasarkan nomor Airway Bill.
+2.	**Reserve Cargo List**: tabel yang berisi daftar reservasi kargo masuk.
+3.	**Reserve Cargo**: tombol untuk membuat *reserve incoming cargo*.
+
+<h5>Langkah-langkah membuat <em>Reserve Cargo Incoming</em> :</h5>
+
+1. Klik tombol
+2. ![Form Reserve Incoming Cargo](https://github.com/EDIfly-Indonesia/CIS-2.0/blob/main/images/88_form_reserve_cargo.png)
+    a.	Isi Nomor Airway Bill.
+    b.	Pilih airport *Origin* sesuai dengan kota asal penerbangan.
+    c.	Pilih EMPU yang digunakan.
+    d.	Klik tombol *Save* untuk menyimpan perubahan.
+
