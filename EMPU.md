@@ -24,19 +24,19 @@ Terdapat 3 kelompok tampilan pada halaman deposit.
 2. **Account Code** : kode EMPU
 3. **Cash Statement** : informasi mutasi deposit yang digunakan oleh EMPU pada periode tertentu.
 
-Klik tombol ![Filter](https://github.com/EDIfly-Indonesia/CIS-2.0/blob/main/images/31_button_filter.png) untuk menampilkan pilihan filter yang dapat digunakan untuk memfilter data Cash Statement.
+Klik tombol ![Filter](https://github.com/EDIfly-Indonesia/CIS-2.0/blob/main/images/31_button_filter.png) untuk menampilkan pilihan filter yang dapat digunakan untuk menyaring data Cash Statement.
 
 ![Filter Options](https://github.com/EDIfly-Indonesia/CIS-2.0/blob/main/images/111_EMPU_deposit_filter_options.png)
 
 Pada halaman filter ini terdapat beberapa pilihan diantaranya:
-- *Create Date*, digunakan untuk memfilter data berdasarkan tanggal transaksi cash dilakukan.
-- *Description*, digunakan untuk memfilter data berdasarkan deskripsi transaksi cash yang dilakukan.
-- *Category*, berisikan pilihan kategori yang dapat dipilih untuk memfilter data seperti *incoming*, *outgoing*, *topup*, dan *refund*
+- *Create Date*, digunakan untuk menyaring data berdasarkan tanggal transaksi cash dilakukan.
+- *Description*, digunakan untuk menyaring data berdasarkan deskripsi transaksi cash yang dilakukan.
+- *Category*, berisikan pilihan kategori yang dapat dipilih untuk menyaring data seperti *incoming*, *outgoing*, *topup*, dan *refund*
 
 <h2>C.	Halaman Booking </h2>
 
 Halaman *Booking* adalah sebuah halaman yang menyediakan informasi terkait dengan booking, termasuk daftar booking, status booking, detail dari setiap booking, dan informasi lainnya. Halaman ini juga memiliki menu yang memungkinkan pengguna untuk membuat booking jika mereka sudah memiliki nomor Airway Bill.
-![Booking List](https://github.com/EDIfly-Indonesia/CIS-2.0/blob/main/images/75_booking_list.png)
+![Booking List](https://github.com/EDIfly-Indonesia/CIS-2.0/blob/main/images/92_booking_list_EMPU.png)
 
 1. **Booking List**: tabel yang berisi daftar pemesanan berdasarkan nomor Airway Bill.
 2. **Airway Bill Number Search**: kolom pencarian untuk mencari data booking menggunakan nomor Airway Bill.
@@ -53,7 +53,7 @@ Halaman *Booking* adalah sebuah halaman yang menyediakan informasi terkait denga
 5.	Masukan tanggal penerbangan pada kolom input *Flight Date*.
 6.	Masukan jumlah koli pada kolom input *Pieces* dan berat pada kolom input *Weight*.
 7.	Pilih Jenis Komoditi barang yang akan dikirim pada kolom input *Commodity*.
-8.	Pilih jasa *Regulated Agent* pada kolom input RA dan Ekspedisi Muatan Pesawat Udara yang akan digunakan pada kolom input Empu.
+8.	Pilih jasa *Regulated Agent* pada kolom input RA dan Ekspedisi Muatan Pesawat Udara yang akan digunakan pada kolom input EMPU. *apabila booking melalui portal EMPU maka kolom input EMPU akan terisi secara otomatis sesuai dengan informasi akun pada saat proses login.
 9.	Isi nama pengirim pada pada kolom input *Shipper Name* dan alamat pengirim pada kolom input *Shipper Address*.
 10.	Isi nama penerima pada kolom input *Consignee Name* dan alamat penerima pada kolom input *Consignee Address*.
 11.	![Back](https://github.com/EDIfly-Indonesia/CIS-2.0/blob/main/images/80_button_back.png) untuk kembali ke halaman booking.
@@ -70,7 +70,7 @@ Halaman *Booking* adalah sebuah halaman yang menyediakan informasi terkait denga
 <h2>D.	<em>Reserve Cargo</em></h2>
 
 *Reserve Cargo* adalah halaman yang menampilkan semua informasi tentang *reserve incoming cargo* seperti daftar reservasi, status reservasi, detail dari setiap reservasi dan informasi lainnya yang terkait dengan reservasi. Pada halaman ini juga terdapat menu untuk membuat reservasi jika sudah mempunyai nomor Airway Bill.
-![Reserve Incoming Cargo](https://github.com/EDIfly-Indonesia/CIS-2.0/blob/main/images/86_reserve_incoming_cargo.png)
+![Reserve Incoming Cargo](https://github.com/EDIfly-Indonesia/CIS-2.0/blob/main/images/93_reserve_incoming_cargo_list_EMPU.png)
 
 1.	**AWB Number Search**: kolom untuk mencari data *reserve incoming cargo* berdasarkan nomor Airway Bill.
 2.	**Reserve Cargo List**: tabel yang berisi daftar reservasi kargo masuk.
@@ -82,7 +82,7 @@ Halaman *Booking* adalah sebuah halaman yang menyediakan informasi terkait denga
 2. ![Form Reserve Incoming Cargo](https://github.com/EDIfly-Indonesia/CIS-2.0/blob/main/images/88_form_reserve_cargo.png)
     - Isi Nomor Airway Bill.
     - Pilih airport *Origin* sesuai dengan kota asal penerbangan.
-    - Pilih EMPU yang digunakan.
+    - Pilih EMPU yang digunakan. (* kolom EMPU akan terisi secara otomatis sesuai dengan informasi akun pada saat proses login)	
     - Klik tombol *Save* untuk menyimpan perubahan.
 3.	Setelah melakukan reservasi maka dalam *Reserve Cargo List* akan muncul data reservasi yang baru ditambahkan.
 
