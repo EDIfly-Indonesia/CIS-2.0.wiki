@@ -86,7 +86,59 @@ Halaman *Booking* adalah sebuah halaman yang menyediakan informasi terkait denga
     - Klik tombol *Save* untuk menyimpan perubahan.
 3.	Setelah melakukan reservasi maka dalam *Reserve Cargo List* akan muncul data reservasi yang baru ditambahkan.
 
-> Tips : jika EMPU telah melakukan reserve, maka agen tidak perlu melakukan reserve. Sebaliknya jika agen sudah melakukan reserve maka EMPU tidak perlu melakukan reserve AWB yang sama.
+> Tips : jika EMPU telah melakukan reserve, maka agen tidak perlu melakukan reserve. Sebaliknya jika agen sudah melakukan reserve maka EMPU tidak perlu melakukan reserve untuk nomor Airway Bill yang sama.
+
+
+<h2>D.	Dashboard</h2>
+
+> Dashboard menyajikan informasi mengenai indikator utama dari aktifitas kargo secara sekilas dalam layar tunggal dan berisi beberapa penyajian data/informasi baik (berupa summary data, grafik atau chart). Terdapat 2 halaman *Dashboard* yaitu *Dashboard Incoming* dan *Dashboard Outgoing*. 
+>
+> **Fungsi dashboard hanya diberikan pada user dengan level supervisor atau admin.**
+
+<h3>1. Dashboard Outgoing Domestic</h3>
+
+![Dashboard Outgoing Domestic](https://github.com/EDIfly-Indonesia/CIS-2.0/blob/main/images/94_dashboard_EMPU_summary_outgoing_domestic.png)
+
+> *Dashboard Outgoing Domestic* menampilkan informasi rekapitulasi produksi barang / kargo domestik. Penyajian informasi dikelompokkan menjadi : 
+> 1. *Production Daily*  
+> 1. *Monthy Summary*
+> 1. *Top Agents Chart*
+> 1. *Top Commodity Chart*
+
+#### *Production Daily*
+
+![Production Daily](https://github.com/EDIfly-Indonesia/CIS-2.0/blob/main/images/95_dashboard_EMPU_SOD_daily_production.png)
+
+Pada kelompok ini menampilkan hasil rekapitulasi barang / kargo harian yang dapat dipilih sesuai dengan kolom input tanggal berdasarkan :
+- *Airway Bill*, nomor Airway Bill
+- *Weight*, berat dalam satuan kg
+- *Pieces*, jumlah banyaknya satuan barang
+- *Transactions*, banyaknya transaksi
+- PJKP2U, Pelayanan Jasa Kargo dan Pos Pesawat Udara
+
+
+#### *Monthy Summary*
+
+![Production Monthly](https://github.com/EDIfly-Indonesia/CIS-2.0/blob/main/images/96_dashboard_EMPU_SOD_monthly_production.png)
+
+Pada kelompok ini menampilkan informasi hasil rekapitulasi barang dalam 1 bulan, sesuai data bulan yang dapat dipilih pada kolom input bulan dalam bentuk grafik.
+- *Daily Production Charts*, grafik berdasarkan rekapitulasi produksi harian.
+- *Destination Charts*, grafik berdasarkan hasil rekapitulasi berdasarkan airport tujuan.
+
+
+#### *Top Agents Chart*
+
+![Production by Agent](https://github.com/EDIfly-Indonesia/CIS-2.0/blob/main/images/97_dashboard_EMPU_SOD_top_agents_production.png)
+
+Pada kelompok ini menampilkan informasi rekapitulasi barang / kargo berdasarkan agent kargo yang lebih banyak melakukan pengiriman barang.
+Pengguna dapat mencari agent kargo yang diinginkan menggunakan kolom pencarian dengan memasukkan nama agent kargo tersebut.
+
+
+#### *Top Commodity Chart*
+
+![Production by Commodity](https://github.com/EDIfly-Indonesia/CIS-2.0/blob/main/images/98_dashboard_EMPU_SOD_top_commodity_production.png)
+
+Pada kelompok ini menampilkan informasi rekapitulasi barang / kargo berdasarkan *commodity* atau jenis komoditas.
 
 
 ### Cargo Plan
