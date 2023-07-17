@@ -91,10 +91,17 @@ Halaman *Booking* adalah sebuah halaman yang menyediakan informasi terkait denga
     - Klik tombol *Save* untuk menyimpan perubahan.
 3.	Setelah melakukan reservasi maka dalam *Reserve Cargo List* akan muncul data reservasi yang baru ditambahkan.
 
-> Tips : jika EMPU telah melakukan reserve, maka agen tidak perlu melakukan reserve. Sebaliknya jika agen sudah melakukan reserve makan EMPU tidak perlu melakukan reserve AWB yang sama.
+> Tips : jika EMPU telah melakukan reserve, maka agen tidak perlu melakukan reserve. Sebaliknya jika agen sudah melakukan reserve maka EMPU tidak perlu melakukan reserve AWB yang sama.
 
 <h2>E.	<em>Tracking</em></h2>
 
 *Tracking* adalah halaman untuk melacak status keberadaan kargo berdasarkan nomor Airway Bill. Dalam halaman ini terdapat 2 tab yaitu *Outgoing* dan *Incoming*.
 
 ![Tracking List](https://github.com/EDIfly-Indonesia/CIS-2.0/blob/main/images/89_tracking_list.png)
+
+<h5>Langkah-langkah melakukan <em>Tracking Cargo Incoming</em> :</h5>
+
+1.	Tekan tab Incoming untuk memilih data pencarian Incoming Cargo
+2.	Tekan tab Outgoing untuk memilih data pencarian Outgoing Cargo
+3.  Isi nomor Airway Bill pada kolom pencarian Airway Bill.
+4.  Detail data Incoming/Outgoing Cargo akan muncul dibawah kotak pencarian. ![Tracking Incoming Cargo](https://github.com/EDIfly-Indonesia/CIS-2.0/blob/main/images/90_tracking_incoming.png)
