@@ -3,6 +3,7 @@
 - [Welcome](https://github.com/EDIfly-Indonesia/CIS-2.0/wiki/Welcome)
 - [Server Requirements](https://github.com/EDIfly-Indonesia/CIS-2.0/wiki/Server-Requirements)
 - [Tutorial](https://github.com/EDIfly-Indonesia/CIS-2.0/wiki/Tutorial)
+- [Video Tutorial](https://www.youtube.com/playlist?list=PLyK0WEZoq68gYCjaZrS7AILMgDbDf4P0n)
 
 
 
