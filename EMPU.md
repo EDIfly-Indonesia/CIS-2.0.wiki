@@ -100,10 +100,10 @@ Halaman *Booking* adalah sebuah halaman yang menyediakan informasi terkait denga
 ![Dashboard Outgoing Domestic](https://github.com/EDIfly-Indonesia/CIS-2.0/blob/main/images/94_dashboard_EMPU_summary_outgoing_domestic.png)
 
 > *Dashboard Outgoing Domestic* menampilkan informasi rekapitulasi produksi barang / kargo domestik. Penyajian informasi dikelompokkan menjadi : 
-> 1. *Production Daily*  
-> 1. *Monthy Summary*
-> 1. *Top Agents Chart*
-> 1. *Top Commodity Chart*
+> 1. [*Production Daily*](#production-daily)  
+> 1. [*Monthy Summary*](#monthly-summary)
+> 1. [*Top Agents Chart*](#top-agents-chart)
+> 1. [*Top Commodity Chart*](#top-commodity-chart)
 
 #### *Production Daily*
 
@@ -117,7 +117,7 @@ Pada kelompok ini menampilkan hasil rekapitulasi barang / kargo harian yang dapa
 - PJKP2U, Pelayanan Jasa Kargo dan Pos Pesawat Udara
 
 
-#### *Monthy Summary*
+#### *Monthly Summary*
 
 ![Production Monthly](https://github.com/EDIfly-Indonesia/CIS-2.0/blob/main/images/96_dashboard_EMPU_SOD_monthly_production.png)
 
