@@ -99,7 +99,7 @@ Halaman *Booking* adalah sebuah halaman yang menyediakan informasi terkait denga
 
 ![Tracking List](https://github.com/EDIfly-Indonesia/CIS-2.0/blob/main/images/89_tracking_list.png)
 
-<h5>Langkah-langkah melakukan <em>Tracking Cargo Incoming</em> :</h5>
+<h5>Langkah-langkah melakukan <em>Tracking</em> :</h5>
 
 1.	Tekan tab Incoming untuk memilih data pencarian Incoming Cargo
 2.	Tekan tab Outgoing untuk memilih data pencarian Outgoing Cargo
