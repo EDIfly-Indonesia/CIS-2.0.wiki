@@ -101,7 +101,7 @@ Halaman *Booking* adalah sebuah halaman yang menyediakan informasi terkait denga
 
 > *Dashboard Outgoing Domestic* menampilkan informasi rekapitulasi produksi barang / kargo domestik. Penyajian informasi dikelompokkan menjadi : 
 > 1. [*Production Daily*](#production-daily)  
-> 1. [*Monthy Summary*](#monthly-summary)
+> 1. [*Monthly Summary*](#monthly-summary)
 > 1. [*Top Agents Chart*](#top-agents-chart)
 > 1. [*Top Commodity Chart*](#top-commodity-chart)
 
@@ -140,6 +140,15 @@ Pengguna dapat mencari agent kargo yang diinginkan menggunakan kolom pencarian d
 
 Pada kelompok ini menampilkan informasi rekapitulasi barang / kargo berdasarkan *commodity* atau jenis komoditas.
 
+### 1. Dashboard Outgoing International 
+
+![Dashboard Outgoing International](https://github.com/EDIfly-Indonesia/CIS-2.0/blob/main/images/113_dashboard_EMPU_summary_outgoing_international.png)
+
+> *Dashboard Outgoing International* menampilkan informasi rekapitulasi produksi barang / kargo internasional. Penyajian informasi dikelompokkan menjadi : 
+> 1. [*Production Daily*](#production-daily)  
+> 1. [*Monthly Summary*](#monthly-summary)
+> 1. [*Top Agents Chart*](#top-agents-chart)
+> 1. [*Top Commodity Chart*](#top-commodity-chart)
 
 ### Cargo Plan
 Lorem ipsum dolor sit amet consectetur adipisicing elit. Id, distinctio soluta minus magni autem ut vel dignissimos adipisci pariatur. Aliquam ea eligendi voluptas inventore a, magni, doloribus nihil mollitia ipsam numquam perferendis nisi quidem aspernatur ullam rem. Quasi, officiis et, at possimus iste iure enim nisi saepe libero quod aspernatur.
