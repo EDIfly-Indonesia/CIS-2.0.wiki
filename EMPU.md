@@ -2,4 +2,127 @@
 
 # Ekspedisi Muatan Pesawat Udara
 
-![Under Construction](https://github.com/EDIfly-Indonesia/CIS-2.0/blob/main/images/under-construction-page.png)
+<h2> A. Halaman Login dan Registrasi</h2>
+
+![Halaman Login](https://github.com/EDIfly-Indonesia/CIS-2.0/blob/main/images/91_portal_EMPU.png)
+
+Untuk mengakses setiap fungsi pada aplikasi ini, pengguna harus memiliki akun yang sudah didaftarkan terlebih dahulu. Pengguna harus memastikan melakukan input username dan password dengan benar.
+> Password: Dapat berisi gabungan karakter, numerik ataupun simbol
+
+## Sidebar Menu
+![Sidebar Menu](https://github.com/EDIfly-Indonesia/CIS-2.0/blob/main/images/112_EMPU_sidebar_menu.png)
+
+Pada halaman awal setelah proses login, terdapat *sidebar menu*. Apabila kita klik pada nominal saldo, maka kita akan membuka halaman deposit.
+
+<h2>B. Saldo Deposit</h2>
+
+![Deposit Balance](https://github.com/EDIfly-Indonesia/CIS-2.0/blob/main/images/110_EMPU_deposit_balance.png)
+
+Pada halaman deposit ini akan ditampilkan nominal saldo apabila pengguna telah melakukan deposit.
+Terdapat 3 kelompok tampilan pada halaman deposit. 
+1. **Account Name**	: nama user EMPU yang sudah didaftarkan.
+2. **Account Code** : kode EMPU
+3. **Cash Statement** : informasi mutasi deposit yang digunakan oleh EMPU pada periode tertentu.
+
+Klik tombol ![Filter](https://github.com/EDIfly-Indonesia/CIS-2.0/blob/main/images/31_button_filter.png) untuk menampilkan pilihan filter yang dapat digunakan untuk memfilter data Cash Statement.
+
+![Filter Options](https://github.com/EDIfly-Indonesia/CIS-2.0/blob/main/images/111_EMPU_deposit_filter_options.png)
+
+Pada halaman filter ini terdapat beberapa pilihan diantaranya:
+- *Create Date*, digunakan untuk memfilter data berdasarkan tanggal transaksi cash dilakukan.
+- *Description*, digunakan untuk memfilter data berdasarkan deskripsi transaksi cash yang dilakukan.
+- *Category*, berisikan pilihan kategori yang dapat dipilih untuk memfilter data seperti *incoming*, *outgoing*, *topup*, dan *refund*
+
+<h2>C.	Halaman Booking </h2>
+
+Halaman *Booking* adalah sebuah halaman yang menyediakan informasi terkait dengan booking, termasuk daftar booking, status booking, detail dari setiap booking, dan informasi lainnya. Halaman ini juga memiliki menu yang memungkinkan pengguna untuk membuat booking jika mereka sudah memiliki nomor Airway Bill.
+![Booking List](https://github.com/EDIfly-Indonesia/CIS-2.0/blob/main/images/75_booking_list.png)
+
+1. **Booking List**: tabel yang berisi daftar pemesanan berdasarkan nomor Airway Bill.
+2. **Airway Bill Number Search**: kolom pencarian untuk mencari data booking menggunakan nomor Airway Bill.
+3. **Create Booking**: tombol untuk pembuatan *booking*.
+4. **Filter**: tombol untuk membuka formulir penyaringan data.
+5. **Action**: tombol untuk membuka pilihan menu print barcode dan print PTI.
+
+<h5>Langkah-langkah membuat <em>Booking</em>:</h5>
+
+1.	Klik Tombol ![Create Booking](https://github.com/EDIfly-Indonesia/CIS-2.0/blob/main/images/76_button_create_booking.png) untuk membuka form pembuatan booking. ![Form Booking](https://github.com/EDIfly-Indonesia/CIS-2.0/blob/main/images/77_form_create_booking.png)
+2.	Masukan nomor Airway Bill pada kolom input AWB Number. 
+3.	Masukan airport tujuan pada kolom input *Destination*. 
+4.	Klik icon pesawat yang ada pada kolom input *Flight Number* untuk membuka menu pilihan nomor penerbangan yang tersedia. Lakukan pencarian nomor penerbangan dan pilih nomor penerbangan yang sesuai.
+5.	Masukan tanggal penerbangan pada kolom input *Flight Date*.
+6.	Masukan jumlah koli pada kolom input *Pieces* dan berat pada kolom input *Weight*.
+7.	Pilih Jenis Komoditi barang yang akan dikirim pada kolom input *Commodity*.
+8.	Pilih jasa *Regulated Agent* pada kolom input RA dan Ekspedisi Muatan Pesawat Udara yang akan digunakan pada kolom input Empu.
+9.	Isi nama pengirim pada pada kolom input *Shipper Name* dan alamat pengirim pada kolom input *Shipper Address*.
+10.	Isi nama penerima pada kolom input *Consignee Name* dan alamat penerima pada kolom input *Consignee Address*.
+11.	![Back](https://github.com/EDIfly-Indonesia/CIS-2.0/blob/main/images/80_button_back.png) untuk kembali ke halaman booking.
+12.	![Clear](https://github.com/EDIfly-Indonesia/CIS-2.0/blob/main/images/79_button_clear.png) untuk menghapus semua kolom input formulir.
+13.	![Process](https://github.com/EDIfly-Indonesia/CIS-2.0/blob/main/images/78_button_process.png) untuk melanjutkan proses pembuatan booking.
+
+<h5>Langkah-langkah mencetak Barcode atau Pemberitahuan Tentang Isi (PTI) :</h5>
+
+1. Klik tombol *Action* dari daftar booking.
+2. Klik tombol Print Barcode atau Print PTI. ![Print Barcode](https://github.com/EDIfly-Indonesia/CIS-2.0/blob/main/images/82_print_options.png)
+3. Pastikan anda memilih printer yang tepat sebelum melakukan Print Barcode atau PTI.  ![Print Barcode](https://github.com/EDIfly-Indonesia/CIS-2.0/blob/main/images/84_print_barcode_dialog.png) ![Print PTI](https://github.com/EDIfly-Indonesia/CIS-2.0/blob/main/images/85_print_pti_dialog.png) 
+4. Klik tombol print untuk melanjutkan.
+
+<h2>D.	<em>Reserve Cargo</em></h2>
+
+*Reserve Cargo* adalah halaman yang menampilkan semua informasi tentang *reserve incoming cargo* seperti daftar reservasi, status reservasi, detail dari setiap reservasi dan informasi lainnya yang terkait dengan reservasi. Pada halaman ini juga terdapat menu untuk membuat reservasi jika sudah mempunyai nomor Airway Bill.
+![Reserve Incoming Cargo](https://github.com/EDIfly-Indonesia/CIS-2.0/blob/main/images/86_reserve_incoming_cargo.png)
+
+1.	**AWB Number Search**: kolom untuk mencari data *reserve incoming cargo* berdasarkan nomor Airway Bill.
+2.	**Reserve Cargo List**: tabel yang berisi daftar reservasi kargo masuk.
+3.	**Reserve Cargo**: tombol untuk membuat *reserve incoming cargo*.
+
+<h5>Langkah-langkah membuat <em>Reserve Cargo Incoming</em> :</h5>
+
+1. Klik tombol ![Reserve Cargo Button](https://github.com/EDIfly-Indonesia/CIS-2.0/blob/main/images/87_button_reserve_cargo.png)
+2. ![Form Reserve Incoming Cargo](https://github.com/EDIfly-Indonesia/CIS-2.0/blob/main/images/88_form_reserve_cargo.png)
+    - Isi Nomor Airway Bill.
+    - Pilih airport *Origin* sesuai dengan kota asal penerbangan.
+    - Pilih EMPU yang digunakan.
+    - Klik tombol *Save* untuk menyimpan perubahan.
+3.	Setelah melakukan reservasi maka dalam *Reserve Cargo List* akan muncul data reservasi yang baru ditambahkan.
+
+> Tips : jika EMPU telah melakukan reserve, maka agen tidak perlu melakukan reserve. Sebaliknya jika agen sudah melakukan reserve maka EMPU tidak perlu melakukan reserve AWB yang sama.
+> 
+> ### Cargo Plan
+Lorem ipsum dolor sit amet consectetur adipisicing elit. Id, distinctio soluta minus magni autem ut vel dignissimos adipisci pariatur. Aliquam ea eligendi voluptas inventore a, magni, doloribus nihil mollitia ipsam numquam perferendis nisi quidem aspernatur ullam rem. Quasi, officiis et, at possimus iste iure enim nisi saepe libero quod aspernatur.
+
+
+### Transaction Domestic
+Lorem ipsum dolor sit amet consectetur adipisicing elit. Id, distinctio soluta minus magni autem ut vel dignissimos adipisci pariatur. Aliquam ea eligendi voluptas inventore a, magni, doloribus nihil mollitia ipsam numquam perferendis nisi quidem aspernatur ullam rem. Quasi, officiis et, at possimus iste iure enim nisi saepe libero quod aspernatur.
+
+### Transaction International
+Lorem ipsum dolor sit amet consectetur adipisicing elit. Id, distinctio soluta minus magni autem ut vel dignissimos adipisci pariatur. Aliquam ea eligendi voluptas inventore a, magni, doloribus nihil mollitia ipsam numquam perferendis nisi quidem aspernatur ullam rem. Quasi, officiis et, at possimus iste iure enim nisi saepe libero quod aspernatur.
+
+### Users
+Lorem ipsum dolor sit amet consectetur adipisicing elit. Id, distinctio soluta minus magni autem ut vel dignissimos adipisci pariatur. Aliquam ea eligendi voluptas inventore a, magni, doloribus nihil mollitia ipsam numquam perferendis nisi quidem aspernatur ullam rem. Quasi, officiis et, at possimus iste iure enim nisi saepe libero quod aspernatur.
+
+#### Create Users
+Lorem ipsum dolor sit amet consectetur adipisicing elit. Id, distinctio soluta minus magni autem ut vel dignissimos adipisci pariatur. Aliquam ea eligendi voluptas inventore a, magni, doloribus nihil mollitia ipsam numquam perferendis nisi quidem aspernatur ullam rem. Quasi, officiis et, at possimus iste iure enim nisi saepe libero quod aspernatur.
+
+#### Edit User
+Lorem ipsum dolor sit amet consectetur adipisicing elit. Id, distinctio soluta minus magni autem ut vel dignissimos adipisci pariatur. Aliquam ea eligendi voluptas inventore a, magni, doloribus nihil mollitia ipsam numquam perferendis nisi quidem aspernatur ullam rem. Quasi, officiis et, at possimus iste iure enim nisi saepe libero quod aspernatur.
+
+### Tracking
+Lorem ipsum dolor sit amet consectetur adipisicing elit. Id, distinctio soluta minus magni autem ut vel dignissimos adipisci pariatur. Aliquam ea eligendi voluptas inventore a, magni, doloribus nihil mollitia ipsam numquam perferendis nisi quidem aspernatur ullam rem. Quasi, officiis et, at possimus iste iure enim nisi saepe libero quod aspernatur.
+
+### Report
+Lorem ipsum dolor sit amet consectetur adipisicing elit. Id, distinctio soluta minus magni autem ut vel dignissimos adipisci pariatur. Aliquam ea eligendi voluptas inventore a, magni, doloribus nihil mollitia ipsam numquam perferendis nisi quidem aspernatur ullam rem. Quasi, officiis et, at possimus iste iure enim nisi saepe libero quod aspernatur.
+- #### Summary Cargo Plan
+Lorem ipsum dolor sit amet consectetur, adipisicing elit. Neque, tempora ea. Debitis quisquam impedit officiis, accusamus nobis earum vitae minus, molestias recusandae odio amet ullam deleniti commodi omnis sed ab!
+
+- #### Summary Incoming Domestic
+Lorem ipsum dolor sit amet consectetur, adipisicing elit. Neque, tempora ea. Debitis quisquam impedit officiis, accusamus nobis earum vitae minus, molestias recusandae odio amet ullam deleniti commodi omnis sed ab!
+
+- #### Summary Incoming International
+Lorem ipsum dolor sit amet consectetur, adipisicing elit. Neque, tempora ea. Debitis quisquam impedit officiis, accusamus nobis earum vitae minus, molestias recusandae odio amet ullam deleniti commodi omnis sed ab!
+
+- #### Summary Outgoing domestic
+Lorem ipsum dolor sit amet consectetur, adipisicing elit. Neque, tempora ea. Debitis quisquam impedit officiis, accusamus nobis earum vitae minus, molestias recusandae odio amet ullam deleniti commodi omnis sed ab!
+
+- #### Summary Outgoing International
+Lorem ipsum dolor sit amet consectetur, adipisicing elit. Neque, tempora ea. Debitis quisquam impedit officiis, accusamus nobis earum vitae minus, molestias recusandae odio amet ullam deleniti commodi omnis sed ab!
