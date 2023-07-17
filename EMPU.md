@@ -2,7 +2,7 @@
 
 # Ekspedisi Muatan Pesawat Udara
 
-<h2> A. Halaman Login dan Registrasi</h2>
+<h2> A. Halaman Login</h2>
 
 ![Halaman Login](https://github.com/EDIfly-Indonesia/CIS-2.0/blob/main/images/91_portal_EMPU.png)
 
@@ -87,8 +87,9 @@ Halaman *Booking* adalah sebuah halaman yang menyediakan informasi terkait denga
 3.	Setelah melakukan reservasi maka dalam *Reserve Cargo List* akan muncul data reservasi yang baru ditambahkan.
 
 > Tips : jika EMPU telah melakukan reserve, maka agen tidak perlu melakukan reserve. Sebaliknya jika agen sudah melakukan reserve maka EMPU tidak perlu melakukan reserve AWB yang sama.
-> 
-> ### Cargo Plan
+
+
+### Cargo Plan
 Lorem ipsum dolor sit amet consectetur adipisicing elit. Id, distinctio soluta minus magni autem ut vel dignissimos adipisci pariatur. Aliquam ea eligendi voluptas inventore a, magni, doloribus nihil mollitia ipsam numquam perferendis nisi quidem aspernatur ullam rem. Quasi, officiis et, at possimus iste iure enim nisi saepe libero quod aspernatur.
 
 
