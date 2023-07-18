@@ -185,26 +185,53 @@ Cargo Plan Outgoing menampilkan informasi perkiraan sementara barang / kargo *ou
 - Jumlah Airway Bill, 
 - Jumlah *Pieces* dalam satuan koli, 
 - Jumlah *Weight* berat dalam satuan kg, 
-- dan perkiraan jumlah Amount.
+- dan perkiraan jumlah *Amount*.
 
 Informasi *Cargo Plan Outgoing* dapat disaring berdasarkan tanggal tertentu.
 
 
 ### 2. Cargo Plan Incoming
 
-### Transaction Domestic
-Lorem ipsum dolor sit amet consectetur adipisicing elit. Id, distinctio soluta minus magni autem ut vel dignissimos adipisci pariatur. Aliquam ea eligendi voluptas inventore a, magni, doloribus nihil mollitia ipsam numquam perferendis nisi quidem aspernatur ullam rem. Quasi, officiis et, at possimus iste iure enim nisi saepe libero quod aspernatur.
+![Cargo Plan Incoming](https://github.com/EDIfly-Indonesia/CIS-2.0/blob/main/images/116_EMPU_cargo_plan_incoming.png)
 
-### Transaction International
-Lorem ipsum dolor sit amet consectetur adipisicing elit. Id, distinctio soluta minus magni autem ut vel dignissimos adipisci pariatur. Aliquam ea eligendi voluptas inventore a, magni, doloribus nihil mollitia ipsam numquam perferendis nisi quidem aspernatur ullam rem. Quasi, officiis et, at possimus iste iure enim nisi saepe libero quod aspernatur.
+Cargo Plan Incoming menampilkan informasi perkiraan sementara barang / kargo *incoming*. Dimana didalamnya terdapat informasi
+- Jumlah Airway Bill, 
+- Jumlah *Pieces* dalam satuan koli, 
+- Jumlah *Weight* berat dalam satuan kg, 
+- dan perkiraan jumlah *Amount*.
 
-### Users
-Lorem ipsum dolor sit amet consectetur adipisicing elit. Id, distinctio soluta minus magni autem ut vel dignissimos adipisci pariatur. Aliquam ea eligendi voluptas inventore a, magni, doloribus nihil mollitia ipsam numquam perferendis nisi quidem aspernatur ullam rem. Quasi, officiis et, at possimus iste iure enim nisi saepe libero quod aspernatur.
+Informasi *Cargo Plan Incoming* dapat disaring berdasarkan tanggal tertentu.
+
+
+## F. Users
+
+> Fungsi untuk membuat pengguna EMPU yang dapat membuka Portal Agent. 
+> Hanya *user role* Super User yang dapat membuat pengguna EMPU.
 
 #### Create Users
 Lorem ipsum dolor sit amet consectetur adipisicing elit. Id, distinctio soluta minus magni autem ut vel dignissimos adipisci pariatur. Aliquam ea eligendi voluptas inventore a, magni, doloribus nihil mollitia ipsam numquam perferendis nisi quidem aspernatur ullam rem. Quasi, officiis et, at possimus iste iure enim nisi saepe libero quod aspernatur.
 
 #### Edit User
+Lorem ipsum dolor sit amet consectetur adipisicing elit. Id, distinctio soluta minus magni autem ut vel dignissimos adipisci pariatur. Aliquam ea eligendi voluptas inventore a, magni, doloribus nihil mollitia ipsam numquam perferendis nisi quidem aspernatur ullam rem. Quasi, officiis et, at possimus iste iure enim nisi saepe libero quod aspernatur.
+
+## G.	Tracking
+
+*Tracking* adalah halaman untuk melacak status keberadaan kargo berdasarkan nomor Airway Bill. Dalam halaman ini terdapat 2 tab yaitu *Outgoing* dan *Incoming*.
+
+![Tracking List](https://github.com/EDIfly-Indonesia/CIS-2.0/blob/main/images/89_tracking_list.png)
+
+<h5>Langkah-langkah melakukan <em>Tracking</em> :</h5>
+
+1.	Tekan tab Incoming untuk memilih data pencarian Incoming Cargo
+2.	Tekan tab Outgoing untuk memilih data pencarian Outgoing Cargo
+3.  Isi nomor Airway Bill pada kolom pencarian Airway Bill.
+4.  Detail data Incoming/Outgoing Cargo akan muncul dibawah kotak pencarian. ![Tracking Incoming Cargo](https://github.com/EDIfly-Indonesia/CIS-2.0/blob/main/images/90_tracking_incoming.png)
+
+
+### Transaction Domestic
+Lorem ipsum dolor sit amet consectetur adipisicing elit. Id, distinctio soluta minus magni autem ut vel dignissimos adipisci pariatur. Aliquam ea eligendi voluptas inventore a, magni, doloribus nihil mollitia ipsam numquam perferendis nisi quidem aspernatur ullam rem. Quasi, officiis et, at possimus iste iure enim nisi saepe libero quod aspernatur.
+
+### Transaction International
 Lorem ipsum dolor sit amet consectetur adipisicing elit. Id, distinctio soluta minus magni autem ut vel dignissimos adipisci pariatur. Aliquam ea eligendi voluptas inventore a, magni, doloribus nihil mollitia ipsam numquam perferendis nisi quidem aspernatur ullam rem. Quasi, officiis et, at possimus iste iure enim nisi saepe libero quod aspernatur.
 
 ### Tracking
