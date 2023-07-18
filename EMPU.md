@@ -99,7 +99,7 @@ Halaman *Booking* adalah sebuah halaman yang menyediakan informasi terkait denga
 
 ![Dashboard Outgoing Domestic](https://github.com/EDIfly-Indonesia/CIS-2.0/blob/main/images/94_dashboard_EMPU_summary_outgoing_domestic.png)
 
-> *Dashboard Outgoing Domestic* menampilkan informasi rekapitulasi produksi barang / kargo domestik. Penyajian informasi dikelompokkan menjadi : 
+> *Dashboard Outgoing Domestic* menampilkan informasi rekapitulasi produksi barang / kargo dengan tujuan airport domestik. Penyajian informasi dikelompokkan menjadi : 
 > 1. [*Production Daily*](#production-daily)  
 > 1. [*Monthly Summary*](#monthly-summary)
 > 1. [*Top Agents Chart*](#top-agents-chart)
@@ -140,19 +140,57 @@ Pengguna dapat mencari agent kargo yang diinginkan menggunakan kolom pencarian d
 
 Pada kelompok ini menampilkan informasi rekapitulasi barang / kargo berdasarkan *commodity* atau jenis komoditas.
 
-### 1. Dashboard Outgoing International 
+### 2. Dashboard Outgoing International 
 
 ![Dashboard Outgoing International](https://github.com/EDIfly-Indonesia/CIS-2.0/blob/main/images/113_dashboard_EMPU_summary_outgoing_international.png)
 
-> *Dashboard Outgoing International* menampilkan informasi rekapitulasi produksi barang / kargo internasional. Penyajian informasi dikelompokkan menjadi : 
+> *Dashboard Outgoing International* menampilkan informasi rekapitulasi produksi barang / kargo dengan tujuan airport internasional. Penyajian informasi dikelompokkan menjadi : 
 > 1. [*Production Daily*](#production-daily)  
 > 1. [*Monthly Summary*](#monthly-summary)
 > 1. [*Top Agents Chart*](#top-agents-chart)
 > 1. [*Top Commodity Chart*](#top-commodity-chart)
 
-### Cargo Plan
-Lorem ipsum dolor sit amet consectetur adipisicing elit. Id, distinctio soluta minus magni autem ut vel dignissimos adipisci pariatur. Aliquam ea eligendi voluptas inventore a, magni, doloribus nihil mollitia ipsam numquam perferendis nisi quidem aspernatur ullam rem. Quasi, officiis et, at possimus iste iure enim nisi saepe libero quod aspernatur.
 
+### 3. Dashboard Incoming Domestic 
+
+![Dashboard Incoming Domestic](https://github.com/EDIfly-Indonesia/CIS-2.0/blob/main/images/114_dashboard_EMPU_summary_incoming_domestic.png)
+
+> *Dashboard Incoming Domestic* menampilkan informasi rekapitulasi produksi barang / kargo yang masuk dari airport domestic. Penyajian informasi dikelompokkan menjadi : 
+> 1. [*Production Daily*](#production-daily)  
+> 1. [*Monthly Summary*](#monthly-summary)
+> 1. [*Top Agents Chart*](#top-agents-chart)
+> 1. [*Top Commodity Chart*](#top-commodity-chart)
+
+### 4. Dashboard Incoming International
+
+![Dashboard Incoming International](https://github.com/EDIfly-Indonesia/CIS-2.0/blob/main/images/114_dashboard_EMPU_summary_incoming_domestic.png)
+
+> *Dashboard Incoming International* menampilkan informasi rekapitulasi produksi barang / kargo yang masuk dari airport international. Penyajian informasi dikelompokkan menjadi : 
+> 1. [*Production Daily*](#production-daily)  
+> 1. [*Monthly Summary*](#monthly-summary)
+> 1. [*Top Agents Chart*](#top-agents-chart)
+> 1. [*Top Commodity Chart*](#top-commodity-chart)
+ 
+## E. Cargo Plan
+
+> Halaman yang berfungsi untuk melihat perkiraan sementara jumlah koli / berat barang / kargo yang akan keluar atau masuk.
+
+Cargo plan dibagi menjadi 2 :
+
+### 1. Cargo Plan Outgoing
+
+![Cargo Plan Outgoing](https://github.com/EDIfly-Indonesia/CIS-2.0/blob/main/images/115_EMPU_cargo_plan_outgoing.png)
+
+Cargo Plan Outgoing menampilkan informasi perkiraan sementara barang / kargo *outgoing*. Dimana didalamnya terdapat informasi 
+- Jumlah Airway Bill, 
+- Jumlah *Pieces* dalam satuan koli, 
+- Jumlah *Weight* berat dalam satuan kg, 
+- dan perkiraan jumlah Amount.
+
+Informasi *Cargo Plan Outgoing* dapat disaring berdasarkan tanggal tertentu.
+
+
+### 2. Cargo Plan Incoming
 
 ### Transaction Domestic
 Lorem ipsum dolor sit amet consectetur adipisicing elit. Id, distinctio soluta minus magni autem ut vel dignissimos adipisci pariatur. Aliquam ea eligendi voluptas inventore a, magni, doloribus nihil mollitia ipsam numquam perferendis nisi quidem aspernatur ullam rem. Quasi, officiis et, at possimus iste iure enim nisi saepe libero quod aspernatur.
