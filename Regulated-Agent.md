@@ -1,3 +1,33 @@
 [Home](https://github.com/EDIfly-Indonesia/CIS-2.0/wiki) > [Tutorial](https://github.com/EDIfly-Indonesia/CIS-2.0/wiki/Tutorial) > Regulated Agent
 
-![Under Construction](https://github.com/EDIfly-Indonesia/CIS-2.0/blob/main/images/under-construction-page.png)
+*** Cargo Plan
+
+Regulated agent memiliki fungsi dalam membuat ***Cargo Plan***, RA memainkan peran penting dalam mengelola dan memfasilitasi proses pengiriman barang secara efisien dan sesuai dengan persyaratan yang berlaku. Untuk dapat menggunakan fungsi tersebut pengguna akan diminta untuk melakukan <a href="https://github.com/EDIfly-Indonesia/CIS-2.0/wiki/login">login</a> terlebih dahulu.
+
+Setelah data booking tercatat di sistem RA, petugas RA akan segera mengambil tindakan untuk membuat ***Delivery Order***. Tahap ini melibatkan pengumpulan semua informasi yang relevan, seperti rincian pengirim dan penerima, deskripsi barang, serta instruksi pengiriman khusus yang mungkin ada. Petugas RA juga melakukan verifikasi untuk memastikan bahwa semua persyaratan dan regulasi pengiriman terpenuhi dan barang akan dilanjutkan ke terminal kargo untuk proses lebih lanjut oleh **Jaster (Jasa Terkait)**.
+
+![Cargo Plan](https://github.com/EDIfly-Indonesia/CIS-2.0/blob/main/images/117_RA_cargo_plan.png)
+
+Pada tampilan Halaman Cargo Plan terdapat beberapa kelompok, diantaranya:
+
+1.	***AWB Number Search***: Kolom pencarian untuk mencari data cargo plan berdasarkan nomor AWB.
+2.	Tabel Cargo Plan: tabel yang berisi data Cargo Plan.
+3.	Tombol Action: untuk membuka pilihan menu print Barcode dan Print PTI.
+
+*** Delivery Order
+
+Langkah-langkah pembuatan Delivery Order
+1.	Klik tombol action [Action]  kemudian tombol [Edit]  untuk membuka form pembuatan DO.
+
+2.	Selanjutnya Formulir Delivery Order akan terbuka
+
+3.	Isi nomor CSD pada kolom csd number.
+ 
+4.	Isi nama pengemudi pada kolom Driver Name.
+ 
+5.	Isi nomor truk pada kolom Truck Number.
+ 
+6.	Pilih tombol Cancel untuk membatalkan aksi. 
+
+7.	Pilih tombol Save untuk menyimpan perubahan dan melanjutkan proses pembuatan Delivery Order.
+
