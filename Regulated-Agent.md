@@ -18,7 +18,7 @@ Pada tampilan Halaman Cargo Plan terdapat beberapa kelompok, diantaranya:
 
 Langkah-langkah pembuatan Delivery Order
 
-1.	Klik tombol action ![Action](https://github.com/EDIfly-Indonesia/CIS-2.0/blob/main/images/83_button_action.png)  kemudian tombol ![Edit](https://github.com/EDIfly-Indonesia/CIS-2.0/blob/main/images/119_RA_button_edit.png)  untuk membuka form pembuatan DO.
+1.	Klik tombol ![Action](https://github.com/EDIfly-Indonesia/CIS-2.0/blob/main/images/83_button_action.png)  kemudian tombol ![Edit](https://github.com/EDIfly-Indonesia/CIS-2.0/blob/main/images/119_RA_button_edit.png)  untuk membuka formulir pembuatan DO.
 
 2.	Selanjutnya Formulir Delivery Order akan terbuka
 
@@ -41,11 +41,25 @@ Langkah-langkah pembuatan Delivery Order
 
 ![Outgoing Domestic](https://github.com/EDIfly-Indonesia/CIS-2.0/blob/main/images/122_RA_outgoing_domestic_report.png) 
 
-1.	**Tabel Report Outgoing Domestic**: berisi ata laporan barang keluar domestik.
-2.	**Day**: Dropdown untuk memilih hari.
-3.	**Daily**: Tab pilihan untuk tampilan harian.
-4.	**Monthly**: Tab pilihan untuk tampilan bulanan.
-5.	**Filter**: tombol untuk melakukan penyaringan data.
-6.	**Export**: tombol untuk mengekspor data.
-    a.	**Print**: tombol untuk mencetak data.
-    b.	**Excel**: tombol untuk mengekspor sebagai file Excel.
+1.	**Tabel Report Outgoing Domestic**: berisi data barang keluar domestik.
+2.	**Day**: ***Dropdown*** untuk memilih hari.
+3.	**Daily**: Tab untuk menampilkan laporan harian.
+4.	**Monthly**: Tab untuk menampilkan laporan bulanan.
+5.	**Filter**: tombol ![Filter](https://github.com/EDIfly-Indonesia/CIS-2.0/blob/main/images/31_button_filter.png) untuk melakukan penyaringan data.
+6.	**Export**: tombol ![Ekspor](https://github.com/EDIfly-Indonesia/CIS-2.0/blob/main/images/108_EMPU_button_export.png) untuk mengekspor data.
+   a. **Print**: tombol untuk mencetak data.
+   b. **Excel**: tombol untuk mengekspor sebagai file Excel.
+
+
+#### 2. Report Outgoing International
+
+![Outgoing International](https://github.com/EDIfly-Indonesia/CIS-2.0/blob/main/images/123_RA_outgoing_internasional_report.png) 
+
+1.	**Tabel Report Outgoing International**: berisi data barang keluar internasional.
+2.	**Day**: ***Dropdown*** untuk memilih hari.
+3.	**Daily**: Tab untuk menampilkan laporan harian.
+4.	**Monthly**: Tab untuk menampilkan laporan bulanan.
+5.	**Filter**: tombol ![Filter](https://github.com/EDIfly-Indonesia/CIS-2.0/blob/main/images/31_button_filter.png) untuk melakukan penyaringan data.
+6.	**Export**: tombol ![Ekspor](https://github.com/EDIfly-Indonesia/CIS-2.0/blob/main/images/108_EMPU_button_export.png) untuk mengekspor data.
+   a. **Print**: tombol untuk mencetak data.
+   b. **Excel**: tombol untuk mengekspor sebagai file Excel.
