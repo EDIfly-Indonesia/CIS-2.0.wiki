@@ -18,7 +18,7 @@ Pada tampilan Halaman Cargo Plan terdapat beberapa kelompok, diantaranya:
 
 Langkah-langkah pembuatan Delivery Order
 
-1.	Klik tombol action ![Action](https://github.com/EDIfly-Indonesia/CIS-2.0/blob/main/images/83_button_action.png)  kemudian tombol ![Edit]((https://github.com/EDIfly-Indonesia/CIS-2.0/blob/main/images/119_RA_button_edit.png)  untuk membuka form pembuatan DO.
+1.	Klik tombol action ![Action](https://github.com/EDIfly-Indonesia/CIS-2.0/blob/main/images/83_button_action.png)  kemudian tombol ![Edit](https://github.com/EDIfly-Indonesia/CIS-2.0/blob/main/images/119_RA_button_edit.png)  untuk membuka form pembuatan DO.
 
 2.	Selanjutnya Formulir Delivery Order akan terbuka
 
