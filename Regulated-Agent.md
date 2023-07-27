@@ -1,6 +1,6 @@
 [Home](https://github.com/EDIfly-Indonesia/CIS-2.0/wiki) > [Tutorial](https://github.com/EDIfly-Indonesia/CIS-2.0/wiki/Tutorial) > Regulated Agent
 
-*** Cargo Plan
+### Cargo Plan
 
 Regulated agent memiliki fungsi dalam membuat ***Cargo Plan***, RA memainkan peran penting dalam mengelola dan memfasilitasi proses pengiriman barang secara efisien dan sesuai dengan persyaratan yang berlaku. Untuk dapat menggunakan fungsi tersebut pengguna akan diminta untuk melakukan <a href="https://github.com/EDIfly-Indonesia/CIS-2.0/wiki/login">login</a> terlebih dahulu.
 
@@ -14,12 +14,14 @@ Pada tampilan Halaman Cargo Plan terdapat beberapa kelompok, diantaranya:
 2.	Tabel Cargo Plan: tabel yang berisi data Cargo Plan.
 3.	Tombol Action: untuk membuka pilihan menu print Barcode dan Print PTI.
 
-*** Delivery Order
+### Delivery Order
 
 Langkah-langkah pembuatan Delivery Order
 1.	Klik tombol action [Action]  kemudian tombol [Edit]  untuk membuka form pembuatan DO.
 
 2.	Selanjutnya Formulir Delivery Order akan terbuka
+
+![Edit Cargo Plan](https://github.com/EDIfly-Indonesia/CIS-2.0/blob/main/images/118_RA_edit_cargo_plan.png)
 
 3.	Isi nomor CSD pada kolom csd number.
  
