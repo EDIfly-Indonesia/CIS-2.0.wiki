@@ -14,10 +14,11 @@ Pada tampilan Halaman Cargo Plan terdapat beberapa kelompok, diantaranya:
 2.	Tabel Cargo Plan: tabel yang berisi data Cargo Plan.
 3.	Tombol Action: untuk membuka pilihan menu print Barcode dan Print PTI.
 
-### Delivery Order
+### Delivery Order (DO)
 
 Langkah-langkah pembuatan Delivery Order
-1.	Klik tombol action [Action]  kemudian tombol [Edit]  untuk membuka form pembuatan DO.
+
+1.	Klik tombol action ![Action](https://github.com/EDIfly-Indonesia/CIS-2.0/blob/main/images/83_button_action.png)  kemudian tombol ![Edit]((https://github.com/EDIfly-Indonesia/CIS-2.0/blob/main/images/119_RA_button_edit.png)  untuk membuka form pembuatan DO.
 
 2.	Selanjutnya Formulir Delivery Order akan terbuka
 
@@ -29,7 +30,22 @@ Langkah-langkah pembuatan Delivery Order
  
 5.	Isi nomor truk pada kolom Truck Number.
  
-6.	Pilih tombol Cancel untuk membatalkan aksi. 
+6.	Pilih tombol ![Cancel](https://github.com/EDIfly-Indonesia/CIS-2.0/blob/main/images/120_RA_button_cancel.png) untuk membatalkan aksi. 
 
-7.	Pilih tombol Save untuk menyimpan perubahan dan melanjutkan proses pembuatan Delivery Order.
+7.	Pilih tombol ![Save](https://github.com/EDIfly-Indonesia/CIS-2.0/blob/main/images/121_RA_button_save.png) untuk menyimpan perubahan dan melanjutkan proses pembuatan Delivery Order.
 
+
+### Report Domestic & International
+
+#### 1. Report Outgoing Domestic
+
+![Outgoing Domestic](https://github.com/EDIfly-Indonesia/CIS-2.0/blob/main/images/122_RA_outgoing_domestic_report.png) 
+
+1.	**Tabel Report Outgoing Domestic**: berisi ata laporan barang keluar domestik.
+2.	**Day**: Dropdown untuk memilih hari.
+3.	**Daily**: Tab pilihan untuk tampilan harian.
+4.	**Monthly**: Tab pilihan untuk tampilan bulanan.
+5.	**Filter**: tombol untuk melakukan penyaringan data.
+6.	**Export**: tombol untuk mengekspor data.
+    a.	**Print**: tombol untuk mencetak data.
+    b.	**Excel**: tombol untuk mengekspor sebagai file Excel.
