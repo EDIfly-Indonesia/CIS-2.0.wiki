@@ -99,3 +99,7 @@ A: Hubungi tim customer service untuk memperbaiki atau membatalkan reservasi kar
 Q: Bagaimana cara melihat status pembayaran pada laporan kargo?
 
 A: Pada halaman laporan kargo, status pembayaran dapat dilihat dalam kolom yang relevan dalam tabel atau Filter Button laporan berdasarkan status pembayaran.
+
+Q: Bagaimana jika terjadi selisih data timbang antara Regulated Agent (RA) APLOG dengan Terminal Kargo. ?
+
+A: Regulated Agent (RA) APLOG akan melakukan update berat timbangan di RA melalui SITEK sesuai berat timbangan di Terminal Kargo. Aplikasi CIS 2.0 akan melakukan update ke SITEK melalui API.
