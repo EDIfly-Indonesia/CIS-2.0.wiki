@@ -2,64 +2,32 @@
 
 - [Welcome](https://github.com/EDIfly-Indonesia/CIS-2.0/wiki/Welcome)
 - [Server Requirements](https://github.com/EDIfly-Indonesia/CIS-2.0/wiki/Server-Requirements)
+- [Frequently Asked Question](https://github.com/EDIfly-Indonesia/CIS-2.0/wiki/faq)
 - [Tutorial](https://github.com/EDIfly-Indonesia/CIS-2.0/wiki/Tutorial)
-- [Video Tutorial](https://www.youtube.com/playlist?list=PLyK0WEZoq68gYCjaZrS7AILMgDbDf4P0n)
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
+  - [Login](https://github.com/EDIfly-Indonesia/CIS-2.0/wiki/Login)
+  - [Dashboard](https://github.com/EDIfly-Indonesia/CIS-2.0/wiki/Dashboard)
+    - [Overview](https://github.com/EDIfly-Indonesia/CIS-2.0/wiki/Dashboard-Overview)
+    - [Stakeholders](https://github.com/EDIfly-Indonesia/CIS-2.0/wiki/Dashboard-Stakeholders)
+    - [Commodity](https://github.com/EDIfly-Indonesia/CIS-2.0/wiki/Dashboard-Commodity)
+    - [Airport](https://github.com/EDIfly-Indonesia/CIS-2.0/wiki/Dashboard-Airport)
+    - [Performance](https://github.com/EDIfly-Indonesia/CIS-2.0/wiki/Dashboard-Performance)
+  - [Outgoing Cargo](https://github.com/EDIfly-Indonesia/CIS-2.0/wiki/Outgoing)
+  - [Incoming Cargo](https://github.com/EDIfly-Indonesia/CIS-2.0/wiki/Incoming)
+    - [+ Flight Schedule Arrival](https://github.com/EDIfly-Indonesia/CIS-2.0/wiki/Add-Flight-Schedule-Arrival)
+    - [Cargo Manifest](https://github.com/EDIfly-Indonesia/CIS-2.0/wiki/Manifest)
+    - [Cargo In Storage](https://github.com/EDIfly-Indonesia/CIS-2.0/wiki/Cargo-In-Storage)
+    - [IPB](https://github.com/EDIfly-Indonesia/CIS-2.0/wiki/IPB)
+    - [Tracking AWB](https://github.com/EDIfly-Indonesia/CIS-2.0/wiki/Tracking-Awb)
+  - Transaction
+    - [DO List](https://github.com/EDIfly-Indonesia/CIS-2.0/wiki/DO)
+    - [Invoice](https://github.com/EDIfly-Indonesia/CIS-2.0/wiki/Invoice)
+  - Telex
+    - [Incoming](https://github.com/EDIfly-Indonesia/CIS-2.0/wiki/Telex-Incoming)
+    - [Outgoing](https://github.com/EDIfly-Indonesia/CIS-2.0/wiki/Telex-Outging)
+  - Report
+    - [Domestic](https://github.com/EDIfly-Indonesia/CIS-2.0/wiki/Report-Domestic)
+    - [International](https://github.com/EDIfly-Indonesia/CIS-2.0/wiki/Report-International)
+  - [Jaster](https://github.com/EDIfly-Indonesia/CIS-2.0/wiki/Jaster)
+  - [EMPU](https://github.com/EDIfly-Indonesia/CIS-2.0/wiki/EMPU)
+  - [Regulated Agent](https://github.com/EDIfly-Indonesia/CIS-2.0/wiki/Regulated-Agent)
+  - [Agent](https://github.com/EDIfly-Indonesia/CIS-2.0/wiki/Cargo-Agent)

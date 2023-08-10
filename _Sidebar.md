@@ -1,5 +1,6 @@
 - [Welcome](https://github.com/EDIfly-Indonesia/CIS-2.0/wiki/Welcome)
 - [Server Requirements](https://github.com/EDIfly-Indonesia/CIS-2.0/wiki/Server-Requirements)
+- [Frequently Asked Question](https://github.com/EDIfly-Indonesia/CIS-2.0/wiki/faq)
 - [Tutorial](https://github.com/EDIfly-Indonesia/CIS-2.0/wiki/Tutorial)
   - [Login](https://github.com/EDIfly-Indonesia/CIS-2.0/wiki/Login)
   - [Dashboard](https://github.com/EDIfly-Indonesia/CIS-2.0/wiki/Dashboard)
